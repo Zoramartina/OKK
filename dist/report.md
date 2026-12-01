@@ -1,42 +1,30 @@
 # 直播源清洗报告
 
-生成时间：2026-11-30 09:51 (UTC+8)
+生成时间：2026-12-01 17:35 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
 | 实测通过 | 553 |
-| 未通过校验（保留待核） | 89 |
-| 本机判定不可达 | 890 |
-| 写入订阅 | 642 |
-| 有效频道数 | 569 |
-| 平均响应 | 1210 ms |
+| 未通过校验（保留待核） | 79 |
+| 本机判定不可达 | 900 |
+| 写入订阅 | 632 |
+| 有效频道数 | 561 |
+| 平均响应 | 1120 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
-| RTHK32 | 点播列表（非直播） |
-| TVB星河3 | 播放列表停滞（循环回放） |
-| ViuTVsix | 播放列表停滞（循环回放） |
 | 无线新闻台 | 点播列表（非直播） |
 | 澳视卫星 | 点播列表（非直播） |
 | 澳视澳门 | 点播列表（非直播） |
 | 澳门体育 | 点播列表（非直播） |
 | 澳门综艺 | 点播列表（非直播） |
 | 澳门莲花 | 点播列表（非直播） |
-| 天映新加坡 | 播放列表停滞（循环回放） |
-| 天映经典台2 | 播放列表停滞（循环回放） |
 | 东方卫视 | 播放列表停滞（循环回放） |
-| 凤凰香港 | 播放列表停滞（循环回放） |
-| 凤凰香港 | 播放列表停滞（循环回放） |
+| 澳门卫视 | 点播列表（非直播） |
 | 澳视澳门 | 点播列表（非直播） |
-| 澳视卫星 | 点播列表（非直播） |
-| 无线新闻 | 点播列表（非直播） |
-| TVB星河 | 播放列表停滞（循环回放） |
-| 华丽翡翠台 | 点播列表（非直播） |
-| ViuTV | 播放列表停滞（循环回放） |
-| ViuTV | 播放列表停滞（循环回放） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -46,18 +34,29 @@
 | 东森超视 | 非 http(s) 协议（rtmp） |
 | MOMO TV | 非 http(s) 协议（rtmp） |
 | 纬来日本 | 非 http(s) 协议（rtmp） |
+| 纬来体育 | 非 http(s) 协议（rtmp） |
+| 纬来育乐 | 非 http(s) 协议（rtmp） |
+| 纬来精采 | 播放列表停滞（循环回放） |
+| TVBS新闻台 | 播放列表停滞（循环回放） |
+| 八大戏剧台 | 点播列表（非直播） |
+| ASTRO AOD | 播放列表停滞（循环回放） |
+| DAZN体育1 | 非 http(s) 协议（rtmp） |
+| DAZN体育2 | 非 http(s) 协议（rtmp） |
+| 凤凰香港台 | 播放列表停滞（循环回放） |
+| VIUTV | 播放列表停滞（循环回放） |
+| VIUTV | 播放列表停滞（循环回放） |
+| HOY TV | 点播列表（非直播） |
 
 ## 本机判定不可达（节选）
 
 | 频道 | 状态 | 地址 |
 | --- | --- | --- |
+| CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
-| CEC国际健康 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv4.m3u8` |
-| CEC国际教育 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv3.m3u8` |
-| CEC国际旅游 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv2.m3u8` |
-| CEC汉语文化 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv1.m3u8` |
+| 安多卫视 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
+| 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
 | 黑龙江卫视 | URLError | `https://idclive.hljtv.com:4430/live/hljws_own.m3u8` |
 | 黑龙江农业科教频道 | URLError | `https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8` |
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
@@ -79,6 +78,7 @@
 | 朝天综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/pla` |
 | 易门综合 | 连接超时 | `https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m` |
 | 通海电视台 | 连接超时 | `https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c` |
+| 西宁新闻综合 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
 | 宁夏公共 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8` |
 | 宁夏文旅 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8` |
 | Astro欢喜台 | URLError | `https://cdn3.indevs.in/stream/live/hxt/` |
@@ -106,34 +106,34 @@
 | NewTV爱情剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c` |
 | 天映 | URLError | `https://cdn3.indevs.in/stream/live/typd/` |
 | 天映经典 | URLError | `https://cdn3.indevs.in/stream/live/ccm/` |
-| 美亚电影 | 连接超时 | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
-| RMTV | HTTP 404 | `https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8` |
+| 美亚电影 | RemoteDisconnected | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
 | iQIYI | URLError | `https://cdn3.indevs.in/stream/live/iqiyi/` |
 | Jade | 连接超时 | `http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8` |
 | CCTV2 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=CCTV2` |
-| … | 另有 830 条 | |
+| Asian Drama | 连接超时 | `http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8` |
+| … | 另有 840 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 218 |
-| HTTP 404 | 155 |
+| 连接超时 | 225 |
+| HTTP 404 | 148 |
 | 连接被拒 | 127 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 82 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 86 |
 | TLS 握手失败 | 71 |
-| URLError | 62 |
-| 域名解析失败 | 52 |
+| URLError | 64 |
+| 域名解析失败 | 51 |
 | HTTP 500 | 42 |
-| 返回非流内容 | 23 |
-| HTTP 502 | 20 |
-| HTTP 302 | 16 |
+| 返回非流内容 | 26 |
+| HTTP 502 | 23 |
+| HTTP 302 | 15 |
 | HTTP 418 | 8 |
 | HTTP 523 | 5 |
 | HTTP 400 | 3 |
-| 复核仍失败（HTTP 429（限流/地区限制）） | 2 |
+| RemoteDisconnected | 2 |
 
-完整逐条清单见 `removed.tsv`（890 条）。
+完整逐条清单见 `removed.tsv`（900 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
