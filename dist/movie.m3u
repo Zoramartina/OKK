@@ -9,8 +9,6 @@ http://8.138.7.223/tv/1905.php?id=LIVEOYY31H24H48NE
 http://8.138.7.223/tv/1905.php?id=LIVE3YPYZ30E7V1R0
 
 #电影频道
-#EXTINF:-1 tvg-name="AXN Black" group-title="电影频道",AXN Black
-http://85.14.32.26:8800/udp/239.100.10.17:5000
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" group-title="电影频道",CCTV怀旧剧场
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV第一剧场" group-title="电影频道",CCTV第一剧场

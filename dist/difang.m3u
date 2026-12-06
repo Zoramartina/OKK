@@ -67,8 +67,6 @@ http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b56237284
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 
 #地方·广西
-#EXTINF:-1 tvg-name="南宁影视娱乐" group-title="地方·广西",南宁影视娱乐
-http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 tvg-name="广西国际" group-title="地方·广西",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 #EXTINF:-1 tvg-name="广西新闻" group-title="地方·广西",广西新闻
@@ -215,3 +213,7 @@ http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 http://stream.hrbtv.net/zxpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨都市咨询" group-title="地方·黑龙江",哈尔滨都市咨询
 http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
+
+#地方·广西
+#EXTINF:-1 tvg-name="南宁影视娱乐" group-title="地方·广西",南宁影视娱乐
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8

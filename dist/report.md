@@ -1,28 +1,30 @@
 # 直播源清洗报告
 
-生成时间：2026-12-05 10:20 (UTC+8)
+生成时间：2026-12-06 09:31 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 557 |
-| 未通过校验（保留待核） | 74 |
-| 本机判定不可达 | 901 |
-| 写入订阅 | 631 |
-| 有效频道数 | 562 |
-| 平均响应 | 1182 ms |
+| 实测通过 | 553 |
+| 未通过校验（保留待核） | 80 |
+| 本机判定不可达 | 899 |
+| 写入订阅 | 633 |
+| 有效频道数 | 561 |
+| 平均响应 | 1134 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
+| 南宁影视娱乐 | 播放列表停滞（循环回放） |
 | 澳视卫星 | 点播列表（非直播） |
 | 澳视澳门 | 点播列表（非直播） |
 | 澳门体育 | 点播列表（非直播） |
 | 澳门综艺 | 点播列表（非直播） |
 | 澳门莲花 | 点播列表（非直播） |
 | 东方卫视 | 播放列表停滞（循环回放） |
-| 广东体育 | 播放列表停滞（循环回放） |
+| 澳门卫视 | 点播列表（非直播） |
+| 澳视澳门 | 点播列表（非直播） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -40,12 +42,10 @@
 | ASTRO AOD | 播放列表停滞（循环回放） |
 | DAZN体育1 | 非 http(s) 协议（rtmp） |
 | DAZN体育2 | 非 http(s) 协议（rtmp） |
+| 凤凰香港台 | 播放列表停滞（循环回放） |
+| HOY TV | 点播列表（非直播） |
 | NewTV 超级综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 金牌综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 魅力潇湘 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 古装剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 潮妈辣婆 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -54,8 +54,8 @@
 | CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
-| 吉林卫视 | 连接被拒 | `http://107.150.60.122/live/jlwshd.m3u8` |
 | 安多卫视 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
+| 河南卫视 | 连接被拒 | `http://107.150.60.122/live/hawshd.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
 | 黑龙江卫视 | URLError | `https://idclive.hljtv.com:4430/live/hljws_own.m3u8` |
@@ -98,6 +98,7 @@
 | 香港卫视 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8` |
 | 凤凰中文 | 连接超时 | `http://zmgd.zyrnet.com:8888/hls/110/index.m3u8` |
 | 凤凰资讯 | 连接超时 | `http://zmgd.zyrnet.com:8888/hls/109/index.m3u8` |
+| AXN Black | 连接超时 | `http://85.14.32.26:8800/udp/239.100.10.17:5000` |
 | NewTV古装剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_947_1080P_t10/c` |
 | NewTV大家剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_975_1080P_t10/c` |
 | NewTV家庭剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_999_1080P_t10/c` |
@@ -110,30 +111,29 @@
 | TTV News | TLS 握手失败 | `https://live.wcetv.com/hls/master-ttvnews.m3u8` |
 | CCTV2 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=CCTV2` |
 | Asian Drama | 连接超时 | `http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8` |
-| Mei Ah Movie Channel | 连接超时 | `http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8` |
-| … | 另有 841 条 | |
+| … | 另有 839 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 226 |
-| HTTP 404 | 150 |
-| 连接被拒 | 129 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 84 |
+| 连接超时 | 216 |
+| HTTP 404 | 151 |
+| 连接被拒 | 128 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 86 |
 | TLS 握手失败 | 72 |
 | URLError | 58 |
 | 域名解析失败 | 51 |
 | HTTP 500 | 42 |
 | 返回非流内容 | 26 |
 | HTTP 502 | 23 |
-| HTTP 302 | 15 |
+| HTTP 302 | 16 |
 | HTTP 418 | 8 |
+| RemoteDisconnected | 7 |
 | HTTP 523 | 5 |
 | HTTP 409 | 4 |
-| HTTP 400 | 3 |
 
-完整逐条清单见 `removed.tsv`（901 条）。
+完整逐条清单见 `removed.tsv`（899 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
