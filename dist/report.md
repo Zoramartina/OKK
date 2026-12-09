@@ -1,31 +1,28 @@
 # 直播源清洗报告
 
-生成时间：2026-12-08 15:04 (UTC+8)
+生成时间：2026-12-09 12:46 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 551 |
-| 未通过校验（保留待核） | 80 |
-| 本机判定不可达 | 901 |
-| 写入订阅 | 631 |
-| 有效频道数 | 558 |
-| 平均响应 | 1280 ms |
+| 实测通过 | 522 |
+| 未通过校验（保留待核） | 76 |
+| 本机判定不可达 | 934 |
+| 写入订阅 | 598 |
+| 有效频道数 | 532 |
+| 平均响应 | 1239 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
 | 汶川新闻综合 | 播放列表停滞（循环回放） |
-| 永昌综合 | 播放列表停滞（循环回放） |
-| 澳视卫星 | 点播列表（非直播） |
-| 澳视澳门 | 点播列表（非直播） |
-| 澳门体育 | 点播列表（非直播） |
-| 澳门综艺 | 点播列表（非直播） |
-| 澳门莲花 | 点播列表（非直播） |
 | 东方卫视 | 播放列表停滞（循环回放） |
-| 澳门卫视 | 点播列表（非直播） |
+| 凤凰香港 | 播放列表停滞（循环回放） |
+| 凤凰香港 | 播放列表停滞（循环回放） |
 | 澳视澳门 | 点播列表（非直播） |
+| 澳视卫星 | 点播列表（非直播） |
+| 华丽翡翠台 | 点播列表（非直播） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -43,9 +40,12 @@
 | ASTRO AOD | 播放列表停滞（循环回放） |
 | DAZN体育1 | 非 http(s) 协议（rtmp） |
 | DAZN体育2 | 非 http(s) 协议（rtmp） |
-| 凤凰香港台 | 播放列表停滞（循环回放） |
-| HOY TV | 点播列表（非直播） |
 | NewTV 超级综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 金牌综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 魅力潇湘 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 古装剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 潮妈辣婆 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -54,7 +54,6 @@
 | CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
-| 东方卫视4K | 连接超时 | `https://bp-resource-dfl.bestv.cn/148/3/video.m3u8` |
 | 安多卫视 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
@@ -77,63 +76,64 @@
 | 广元综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/pla` |
 | 旺苍新闻综合 | URLError | `http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playli` |
 | 朝天综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/pla` |
+| 云南都市 | 连接超时 | `https://hwapi.yntv.net/62hdvf/rjwt14.m3u8` |
 | 易门综合 | 连接超时 | `https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m` |
 | 通海电视台 | 连接超时 | `https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c` |
 | 西宁新闻综合 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
 | 宁夏公共 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8` |
 | 宁夏文旅 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8` |
+| Astro AEC | URLError | `http://cdn3.123.rr.kg/stream/live/aec/` |
+| HOY TV | URLError | `http://cdn.123.rr.kg/163189/hoy` |
 | HOY国际财经台 | 连接超时 | `https://cdn11.163189.xyz/163189/hoy76` |
+| HOY资讯台 | URLError | `http://cdn.123.rr.kg/163189/hoy78` |
 | LIVE三立 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8` |
-| NOW新闻台 | HTTP 404 | `http://cdn.123.rr.kg/163189/now` |
+| NOW新闻台 | URLError | `http://cdn.123.rr.kg/163189/now` |
+| RTHK31 | URLError | `http://cdn.123.rr.kg/163189/rthk31` |
+| RTHK32 | URLError | `http://cdn.123.rr.kg/163189/rthk32` |
+| TVB Plus(WebVTT字幕) | URLError | `http://cdn10.123.rr.kg/163189/tvbp/` |
+| TVB1 | URLError | `http://cdn6.123.rr.kg/163189/tvb1` |
+| TVBJ1 | URLError | `http://cdn6.123.rr.kg/163189/j1` |
 | TVBS新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8` |
-| TVB星河3 | HTTP 409 | `http://cdn10.123.rr.kg/163189/xinghe/` |
+| TVB亚洲武侠 | URLError | `http://cdn6.123.rr.kg/163189/yzwx` |
+| TVB星河1 | URLError | `http://cdn3.123.rr.kg/stream/live/tvbxh/` |
+| TVB星河2 | URLError | `http://cdn6.123.rr.kg/163189/tvbxh` |
+| TVB星河3 | URLError | `http://cdn10.123.rr.kg/163189/xinghe/` |
+| ViuTVsix | URLError | `http://cdn10.123.rr.kg/163189/viu6/` |
 | 三立新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8` |
 | 东森新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8` |
 | 中天新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8` |
 | 中视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8` |
-| 华丽翡翠台(新加坡) | 连接超时 | `http://cdn3.123.rr.kg/stream/live/jade/` |
+| 千禧经典台 | URLError | `http://cdn3.123.rr.kg/stream/live/tvbc/` |
+| 华丽翡翠台(新加坡) | URLError | `http://cdn3.123.rr.kg/stream/live/jade/` |
+| 华丽翡翠台1 | URLError | `http://cdn6.123.rr.kg/163189/hlfct` |
 | 华视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8` |
-| 民视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8` |
-| 纬来体育 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89f` |
-| 香港卫视 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8` |
-| 凤凰中文 | 连接超时 | `http://zmgd.zyrnet.com:8888/hls/110/index.m3u8` |
-| 凤凰资讯 | 连接超时 | `http://zmgd.zyrnet.com:8888/hls/109/index.m3u8` |
-| AXN Black | 连接超时 | `http://85.14.32.26:8800/udp/239.100.10.17:5000` |
-| CHC电影 | 连接被拒 | `http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive` |
-| NewTV古装剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_947_1080P_t10/c` |
-| NewTV大家剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_975_1080P_t10/c` |
-| NewTV家庭剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_999_1080P_t10/c` |
-| NewTV泰语剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_949_1080P_t10/c` |
-| NewTV爱情剧场 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c` |
-| 天映新加坡 | HTTP 409 | `http://cdn10.123.rr.kg/163189/typd/` |
-| 天映经典台2 | HTTP 409 | `http://cdn10.123.rr.kg/163189/ccm/` |
-| 美亚电影 | HTTP 404 | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
-| Jade | 连接超时 | `http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8` |
-| TTV News | TLS 握手失败 | `https://live.wcetv.com/hls/master-ttvnews.m3u8` |
-| CCTV2 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=CCTV2` |
-| … | 另有 841 条 | |
+| 娱乐新闻台 | URLError | `http://cdn6.123.rr.kg/163189/ylxw` |
+| 无线新闻台 | URLError | `http://cdn6.123.rr.kg/163189/wxxw` |
+| 无线新闻台2 | URLError | `http://cdn6.123.rr.kg/163189/wxxwt` |
+| 明珠台(WebVTT字幕) | URLError | `http://cdn10.123.rr.kg/163189/mzt/` |
+| … | 另有 874 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 222 |
-| HTTP 404 | 157 |
+| 连接超时 | 226 |
+| HTTP 404 | 151 |
 | 连接被拒 | 126 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 86 |
+| URLError | 96 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 84 |
 | TLS 握手失败 | 72 |
-| URLError | 58 |
 | 域名解析失败 | 51 |
 | HTTP 500 | 42 |
-| 返回非流内容 | 25 |
+| 返回非流内容 | 26 |
 | HTTP 502 | 23 |
-| HTTP 302 | 15 |
+| HTTP 302 | 16 |
 | HTTP 418 | 8 |
 | HTTP 523 | 5 |
-| HTTP 409 | 4 |
 | HTTP 400 | 3 |
+| HTTP 503 | 1 |
 
-完整逐条清单见 `removed.tsv`（901 条）。
+完整逐条清单见 `removed.tsv`（934 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
