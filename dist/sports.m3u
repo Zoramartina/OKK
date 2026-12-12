@@ -63,8 +63,6 @@ http://88.212.7.14/live/esp1_hun/index.m3u8
 http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport 4K Czechia" tvg-name="Eurosport 4K Czechia" group-title="体育·赛事台" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Eurosport 4K Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="Fox Sports (1080p)" group-title="体育·赛事台",Fox Sports (1080p)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 tvg-name="Fox Sports News (1080p)" group-title="体育·赛事台",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-name="KTV Sport Plus" group-title="体育·赛事台",KTV Sport Plus
@@ -109,8 +107,6 @@ http://101.35.240.114:88/live.php?id=五星体育
 http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="天津体育" tvg-name="天津体育" group-title="体育·赛事台",天津体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" group-title="体育·赛事台",广东体育
-http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="辽宁体育" group-title="体育·赛事台",辽宁体育
 http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
 
