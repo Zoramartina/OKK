@@ -1,16 +1,16 @@
 # 直播源清洗报告
 
-生成时间：2026-12-13 16:35 (UTC+8)
+生成时间：2026-12-14 17:13 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 507 |
-| 未通过校验（保留待核） | 84 |
+| 实测通过 | 511 |
+| 未通过校验（保留待核） | 80 |
 | 本机判定不可达 | 941 |
 | 写入订阅 | 591 |
-| 有效频道数 | 527 |
-| 平均响应 | 1165 ms |
+| 有效频道数 | 525 |
+| 平均响应 | 1184 ms |
 
 ## 保留但未校验
 
@@ -18,15 +18,12 @@
 | --- | --- |
 | 汶川新闻综合 | 播放列表停滞（循环回放） |
 | 永昌综合 | 播放列表停滞（循环回放） |
-| 西峰综合 | 播放列表停滞（循环回放） |
 | 东方卫视 | 播放列表停滞（循环回放） |
 | 凤凰香港 | 播放列表停滞（循环回放） |
 | 凤凰香港 | 播放列表停滞（循环回放） |
 | 澳视澳门 | 点播列表（非直播） |
 | 澳视卫星 | 点播列表（非直播） |
 | 华丽翡翠台 | 点播列表（非直播） |
-| 澳门卫视 | 点播列表（非直播） |
-| 澳视澳门 | 点播列表（非直播） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -41,11 +38,14 @@
 | 纬来精采 | 播放列表停滞（循环回放） |
 | TVBS新闻台 | 播放列表停滞（循环回放） |
 | 八大戏剧台 | 点播列表（非直播） |
-| 港台电视31 | 点播列表（非直播） |
 | ASTRO AOD | 播放列表停滞（循环回放） |
 | DAZN体育1 | 非 http(s) 协议（rtmp） |
 | DAZN体育2 | 非 http(s) 协议（rtmp） |
-| 凤凰香港台 | 播放列表停滞（循环回放） |
+| NewTV 超级综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 金牌综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 魅力潇湘 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 古装剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -53,13 +53,11 @@
 | --- | --- | --- |
 | CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
-| 吉林卫视 | 连接被拒 | `http://107.150.60.122/live/jlwshd.m3u8` |
-| 安多卫视 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
-| 河南卫视 | 连接被拒 | `http://107.150.60.122/live/hawshd.m3u8` |
+| CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
+| 安多卫视 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
 | 黑龙江卫视 | URLError | `https://idclive.hljtv.com:4430/live/hljws_own.m3u8` |
-| 哈尔滨新闻综合 | 连接超时 | `http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild` |
 | 黑龙江农业科教频道 | URLError | `https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8` |
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
 | 黑龙江都市 | URLError | `https://idclive.hljtv.com:4430/live/dushi_hd.m3u8` |
@@ -78,10 +76,9 @@
 | 广元综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/pla` |
 | 旺苍新闻综合 | URLError | `http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playli` |
 | 朝天综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/pla` |
-| 泸县新闻综合 | HTTP 504 | `https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playli` |
 | 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m` |
 | 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c` |
-| 西宁新闻综合 | URLError | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
+| 西宁新闻综合 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
 | 宁夏公共 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8` |
 | 宁夏文旅 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8` |
 | Astro AEC | 域名解析失败 | `http://cdn3.123.rr.kg/stream/live/aec/` |
@@ -111,19 +108,22 @@
 | 华视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8` |
 | 娱乐新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/ylxw` |
 | 无线新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxw` |
+| 无线新闻台2 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxwt` |
+| 明珠台(WebVTT字幕) | 域名解析失败 | `http://cdn10.123.rr.kg/163189/mzt/` |
+| 欢喜台 | 域名解析失败 | `http://cdn3.123.rr.kg/stream/live/hxt/` |
 | … | 另有 881 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 207 |
-| HTTP 404 | 151 |
-| 连接被拒 | 141 |
-| 域名解析失败 | 90 |
+| 连接超时 | 205 |
+| HTTP 404 | 157 |
+| 连接被拒 | 140 |
+| 域名解析失败 | 92 |
 | 复核仍失败（HTTP 403（限流/地区限制）） | 84 |
 | TLS 握手失败 | 72 |
-| URLError | 58 |
+| URLError | 56 |
 | HTTP 500 | 42 |
 | 返回非流内容 | 32 |
 | HTTP 502 | 23 |
