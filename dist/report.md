@@ -1,16 +1,16 @@
 # 直播源清洗报告
 
-生成时间：2026-12-15 23:19 (UTC+8)
+生成时间：2026-12-16 17:36 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 489 |
-| 未通过校验（保留待核） | 79 |
-| 本机判定不可达 | 964 |
-| 写入订阅 | 568 |
-| 有效频道数 | 510 |
-| 平均响应 | 1231 ms |
+| 实测通过 | 485 |
+| 未通过校验（保留待核） | 80 |
+| 本机判定不可达 | 967 |
+| 写入订阅 | 565 |
+| 有效频道数 | 507 |
+| 平均响应 | 1072 ms |
 
 ## 保留但未校验
 
@@ -19,11 +19,9 @@
 | 汶川新闻综合 | 播放列表停滞（循环回放） |
 | 永昌综合 | 播放列表停滞（循环回放） |
 | 西峰综合 | 播放列表停滞（循环回放） |
-| 凤凰香港 | 播放列表停滞（循环回放） |
-| 凤凰香港 | 播放列表停滞（循环回放） |
+| 东方卫视 | 播放列表停滞（循环回放） |
+| 澳门卫视 | 点播列表（非直播） |
 | 澳视澳门 | 点播列表（非直播） |
-| 澳视卫星 | 点播列表（非直播） |
-| 华丽翡翠台 | 点播列表（非直播） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -41,11 +39,13 @@
 | ASTRO AOD | 播放列表停滞（循环回放） |
 | DAZN体育1 | 非 http(s) 协议（rtmp） |
 | DAZN体育2 | 非 http(s) 协议（rtmp） |
+| 凤凰香港台 | 播放列表停滞（循环回放） |
 | NewTV 超级综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 金牌综艺 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 魅力潇湘 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 古装剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 潮妈辣婆 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -62,15 +62,16 @@
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
 | 黑龙江都市 | URLError | `https://idclive.hljtv.com:4430/live/dushi_hd.m3u8` |
 | 绍兴电视台公共 | 连接超时 | `http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6` |
+| 萧山生活 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8` |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8` |
 | 荥阳综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8` |
-| 海南公共 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
-| 海南少儿 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
-| 海南文旅 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
-| 海南新闻 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
-| 海南自贸 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
+| 海南公共 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
+| 海南少儿 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
+| 海南文旅 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
+| 海南新闻 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
+| 海南自贸 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
 | 剑阁综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/pla` |
 | 广元公共 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/pla` |
 | 广元综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/pla` |
@@ -110,19 +111,18 @@
 | 无线新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxw` |
 | 无线新闻台2 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxwt` |
 | 明珠台(WebVTT字幕) | 域名解析失败 | `http://cdn10.123.rr.kg/163189/mzt/` |
-| 欢喜台 | 域名解析失败 | `http://cdn3.123.rr.kg/stream/live/hxt/` |
-| … | 另有 904 条 | |
+| … | 另有 907 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 239 |
-| 连接被拒 | 141 |
-| HTTP 404 | 117 |
-| 域名解析失败 | 92 |
+| 连接超时 | 252 |
+| 连接被拒 | 126 |
+| HTTP 404 | 118 |
+| 域名解析失败 | 93 |
 | 复核仍失败（HTTP 403（限流/地区限制）） | 85 |
-| TLS 握手失败 | 72 |
+| TLS 握手失败 | 73 |
 | URLError | 58 |
 | HTTP 500 | 42 |
 | 返回非流内容 | 32 |
@@ -131,9 +131,9 @@
 | RemoteDisconnected | 14 |
 | HTTP 660 | 13 |
 | HTTP 418 | 8 |
-| HTTP 523 | 4 |
+| HTTP 523 | 5 |
 
-完整逐条清单见 `removed.tsv`（964 条）。
+完整逐条清单见 `removed.tsv`（967 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
