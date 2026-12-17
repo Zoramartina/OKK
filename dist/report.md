@@ -1,16 +1,16 @@
 # 直播源清洗报告
 
-生成时间：2026-12-16 17:36 (UTC+8)
+生成时间：2026-12-17 09:33 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 485 |
-| 未通过校验（保留待核） | 80 |
+| 实测通过 | 490 |
+| 未通过校验（保留待核） | 75 |
 | 本机判定不可达 | 967 |
 | 写入订阅 | 565 |
-| 有效频道数 | 507 |
-| 平均响应 | 1072 ms |
+| 有效频道数 | 506 |
+| 平均响应 | 1053 ms |
 
 ## 保留但未校验
 
@@ -18,7 +18,6 @@
 | --- | --- |
 | 汶川新闻综合 | 播放列表停滞（循环回放） |
 | 永昌综合 | 播放列表停滞（循环回放） |
-| 西峰综合 | 播放列表停滞（循环回放） |
 | 东方卫视 | 播放列表停滞（循环回放） |
 | 澳门卫视 | 点播列表（非直播） |
 | 澳视澳门 | 点播列表（非直播） |
@@ -46,6 +45,7 @@
 | NewTV 古装剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 潮妈辣婆 | IPv6 源，Actions 无 IPv6 无法校验 |
+| NewTV 军旅剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -54,29 +54,32 @@
 | CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
+| 东方卫视4K | 连接超时 | `https://bp-resource-dfl.bestv.cn/148/3/video.m3u8` |
 | 安多卫视 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
 | 黑龙江卫视 | URLError | `https://idclive.hljtv.com:4430/live/hljws_own.m3u8` |
+| 汾西综合 | 连接超时 | `https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c92601` |
 | 黑龙江农业科教频道 | URLError | `https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8` |
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
 | 黑龙江都市 | URLError | `https://idclive.hljtv.com:4430/live/dushi_hd.m3u8` |
 | 绍兴电视台公共 | 连接超时 | `http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6` |
-| 萧山生活 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8` |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8` |
 | 荥阳综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8` |
-| 海南公共 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
-| 海南少儿 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
-| 海南文旅 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
-| 海南新闻 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
-| 海南自贸 | 连接超时 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
+| 广东珠江 | 连接超时 | `http://r.jdshipin.com/sE5vO` |
+| 海南公共 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
+| 海南少儿 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
+| 海南文旅 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
+| 海南新闻 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
+| 海南自贸 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
 | 剑阁综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/pla` |
 | 广元公共 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/pla` |
 | 广元综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/pla` |
 | 旺苍新闻综合 | URLError | `http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playli` |
 | 朝天综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/pla` |
+| 松潘新闻综合 | URLError | `http://live.spccmc.com:90/live/spxwzh.m3u8` |
 | 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m` |
 | 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c` |
 | 西宁新闻综合 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
@@ -108,24 +111,21 @@
 | 华丽翡翠台1 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/hlfct` |
 | 华视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8` |
 | 娱乐新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/ylxw` |
-| 无线新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxw` |
-| 无线新闻台2 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxwt` |
-| 明珠台(WebVTT字幕) | 域名解析失败 | `http://cdn10.123.rr.kg/163189/mzt/` |
 | … | 另有 907 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 252 |
+| 连接超时 | 257 |
 | 连接被拒 | 126 |
-| HTTP 404 | 118 |
+| HTTP 404 | 117 |
 | 域名解析失败 | 93 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 85 |
-| TLS 握手失败 | 73 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 83 |
+| TLS 握手失败 | 72 |
 | URLError | 58 |
 | HTTP 500 | 42 |
-| 返回非流内容 | 32 |
+| 返回非流内容 | 31 |
 | HTTP 502 | 23 |
 | HTTP 302 | 16 |
 | RemoteDisconnected | 14 |
