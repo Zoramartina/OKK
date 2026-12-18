@@ -9,6 +9,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
 #EXTINF:-1 tvg-id="FightBox HD" tvg-name="FightBox HD" group-title="体育·格斗",FightBox HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="MMA-TV.com (1080p)" tvg-name="MMA-TV.com (1080p)" group-title="体育·格斗",MMA-TV.com (1080p)
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="Persiana Fight" tvg-name="Persiana Fight" group-title="体育·格斗",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVS Boxing (360p)" tvg-name="TVS Boxing (360p)" group-title="体育·格斗",TVS Boxing (360p)
@@ -65,8 +67,6 @@ https://nhl-firetv.amagi.tv/playlist.m3u8
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-name="Sports Fishing TV" group-title="体育·赛事台",Sports Fishing TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
-#EXTINF:-1 tvg-id="TNT Sports (Argentina) SD (576p)" tvg-name="TNT Sports (Argentina) SD (576p)" group-title="体育·赛事台",TNT Sports (Argentina) SD (576p)
-http://181.78.79.131:8000/play/a0mo
 #EXTINF:-1 tvg-id="TNT Sports Premium ArgentinaHD (1080p)" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="体育·赛事台",TNT Sports Premium ArgentinaHD (1080p)
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-name="Trace Sports" group-title="体育·赛事台",Trace Sports
