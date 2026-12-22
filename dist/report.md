@@ -1,16 +1,16 @@
 # 直播源清洗报告
 
-生成时间：2026-12-21 06:52 (UTC+8)
+生成时间：2026-12-22 09:54 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 499 |
-| 未通过校验（保留待核） | 67 |
-| 本机判定不可达 | 966 |
-| 写入订阅 | 566 |
-| 有效频道数 | 503 |
-| 平均响应 | 966 ms |
+| 实测通过 | 486 |
+| 未通过校验（保留待核） | 68 |
+| 本机判定不可达 | 978 |
+| 写入订阅 | 554 |
+| 有效频道数 | 493 |
+| 平均响应 | 1135 ms |
 
 ## 保留但未校验
 
@@ -54,14 +54,25 @@
 | CCTV-9 | 连接超时 | `https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanli` |
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
+| CEC国际健康 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv4.m3u8` |
+| CEC国际旅游 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv2.m3u8` |
+| CEC汉语文化 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv1.m3u8` |
 | 安多卫视 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） | `http://101.35.240.114:88/live.php?id=湖南卫视4K` |
 | 黑龙江卫视 | URLError | `https://idclive.hljtv.com:4430/live/hljws_own.m3u8` |
+| 哈尔滨娱乐 | URLError | `https://stream.hrbtv.net/ylpd/sd/live.m3u8` |
+| 哈尔滨影视 | URLError | `http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild` |
+| 哈尔滨新闻综合 | URLError | `http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild` |
+| 哈尔滨生活 | URLError | `http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild` |
+| 哈尔滨资讯 | URLError | `http://stream.hrbtv.net/zxpd/sd/live.m3u8` |
+| 哈尔滨都市咨询 | URLError | `http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild` |
 | 黑龙江农业科教频道 | URLError | `https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8` |
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
 | 黑龙江都市 | URLError | `https://idclive.hljtv.com:4430/live/dushi_hd.m3u8` |
 | 绍兴电视台公共 | 连接超时 | `http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6` |
+| 萧山生活 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8` |
+| 诸暨新闻综合 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8` |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8` |
@@ -76,7 +87,6 @@
 | 广元综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/pla` |
 | 旺苍新闻综合 | URLError | `http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playli` |
 | 朝天综合 | 连接超时 | `https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/pla` |
-| 松潘新闻综合 | URLError | `http://live.spccmc.com:90/live/spxwzh.m3u8` |
 | 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m` |
 | 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c` |
 | 西宁新闻综合 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd` |
@@ -101,39 +111,29 @@
 | ViuTVsix | 域名解析失败 | `http://cdn10.123.rr.kg/163189/viu6/` |
 | 三立新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8` |
 | 东森新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8` |
-| 中天新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8` |
-| 中视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8` |
-| 千禧经典台 | 域名解析失败 | `http://cdn3.123.rr.kg/stream/live/tvbc/` |
-| 华丽翡翠台(新加坡) | 域名解析失败 | `http://cdn3.123.rr.kg/stream/live/jade/` |
-| 华丽翡翠台1 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/hlfct` |
-| 华视新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8` |
-| 好消息综合台 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveeve` |
-| 娱乐新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/ylxw` |
-| 无线新闻台 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxw` |
-| 无线新闻台2 | 域名解析失败 | `http://cdn6.123.rr.kg/163189/wxxwt` |
-| … | 另有 906 条 | |
+| … | 另有 918 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 232 |
-| HTTP 404 | 160 |
-| 连接被拒 | 128 |
+| 连接超时 | 237 |
+| HTTP 404 | 158 |
+| 连接被拒 | 129 |
 | 域名解析失败 | 93 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 87 |
-| TLS 握手失败 | 72 |
-| URLError | 57 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 86 |
+| TLS 握手失败 | 75 |
+| URLError | 63 |
 | HTTP 500 | 42 |
-| 返回非流内容 | 30 |
-| HTTP 502 | 24 |
+| 返回非流内容 | 32 |
+| HTTP 502 | 23 |
 | HTTP 302 | 16 |
 | HTTP 418 | 8 |
-| HTTP 523 | 5 |
+| HTTP 523 | 6 |
 | HTTP 400 | 3 |
 | HTTP 503 | 2 |
 
-完整逐条清单见 `removed.tsv`（966 条）。
+完整逐条清单见 `removed.tsv`（978 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
