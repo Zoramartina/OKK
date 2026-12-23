@@ -1,22 +1,23 @@
 # 直播源清洗报告
 
-生成时间：2026-12-23 11:27 (UTC+8)
+生成时间：2026-12-24 07:46 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 308 |
-| 实测通过 | 244 |
-| 未通过校验（保留待核） | 50 |
-| 本机判定不可达 | 14 |
-| 写入订阅 | 294 |
-| 有效频道数 | 294 |
-| 平均响应 | 1545 ms |
+| 实测通过 | 242 |
+| 未通过校验（保留待核） | 57 |
+| 本机判定不可达 | 9 |
+| 写入订阅 | 299 |
+| 有效频道数 | 299 |
+| 平均响应 | 1345 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
 | 安多卫视 | 域名解析失败 |
+| 海南卫视 | 连接超时 |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 黑龙江卫视 | URLError |
 | 哈尔滨娱乐 | URLError |
@@ -32,37 +33,31 @@
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 荥阳综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
+| 海南文旅 | 连接超时 |
+| 海南自贸 | 连接超时 |
 | 剑阁综合 | 连接超时 |
 | 广元公共 | 连接超时 |
 | 广元综合 | 连接超时 |
+| 广安公共 | URLError |
 | 旺苍新闻综合 | URLError |
 | 朝天综合 | 连接超时 |
+| 金川乡村 | 连接超时 |
 | 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 西宁新闻综合 | 域名解析失败 |
 | 宁夏公共 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| 宁夏文旅 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| 好消息综合台 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| BEK TV Sports West | HTTP 421 |
-| EuroSport1 | 连接超时 |
-| KTV Sport Plus | 复核仍失败（HTTP 403（限流/地区限制）） |
 
 ## 本机判定不可达（节选）
 
 | 频道 | 状态 | 地址 |
 | --- | --- | --- |
-| 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
-| 重庆新闻 | 返回非流内容 | `http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
 | 海南公共 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
 | 海南少儿 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
-| 海南文旅 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
 | 海南新闻 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
-| 海南自贸 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
 | Fox Sports (1080p) | HTTP 404 | `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8` |
 | Golf Channel (United States) (576p) | HTTP 404 | `https://tvsen6.aynaott.com/golfchannel/index.m3u8` |
 | 美亚电影 | 返回非流内容 | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
-| RT Doc-Русский（俄语纪录） | HTTP 404 | `https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8` |
 | Red Bull TV | HTTP 404 | `https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3` |
 | RMTV | HTTP 404 | `https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8` |
 
@@ -70,10 +65,10 @@
 
 | 原因 | 条数 |
 | --- | --- |
-| HTTP 404 | 12 |
-| 返回非流内容 | 2 |
+| HTTP 404 | 8 |
+| 返回非流内容 | 1 |
 
-完整逐条清单见 `removed.tsv`（14 条）。
+完整逐条清单见 `removed.tsv`（9 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界

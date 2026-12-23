@@ -11,8 +11,6 @@ https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg0287
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-name="iQIYI" group-title="其他频道",iQIYI
 https://cdn3.indevs.in/stream/live/iqiyi/
-#EXTINF:-1 tvg-name="三农" group-title="其他频道",三农
-http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
 #EXTINF:-1 tvg-name="中华特产" group-title="其他频道",中华特产
 http://120.76.248.139/live/bfgd/4200000158.m3u8
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="其他频道",四海钓鱼
@@ -33,5 +31,7 @@ http://cdn3.123.rr.kg/stream/live/aod/
 http://cdn6.123.rr.kg/163189/ch8
 #EXTINF:-1 tvg-name="CHU" group-title="其他频道",CHU
 http://cdn6.123.rr.kg/163189/chu
+#EXTINF:-1 tvg-name="三农" group-title="其他频道",三农
+http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
 #EXTINF:-1 tvg-name="爱奇艺" group-title="其他频道",爱奇艺
 http://cdn3.123.rr.kg/stream/live/iqiyi/
