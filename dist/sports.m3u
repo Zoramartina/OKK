@@ -43,8 +43,6 @@ http://88.212.7.14/live/esp2_hun/index.m3u8
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="Fox Sports News (1080p)" group-title="体育·赛事台",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1 tvg-name="KTV Sport Plus" group-title="体育·赛事台",KTV Sport Plus
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="M4 Sport (1080p)" tvg-name="M4 Sport (1080p)" group-title="体育·赛事台" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",M4 Sport (1080p)
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="MNB Sport" tvg-name="MNB Sport" group-title="体育·赛事台",MNB Sport

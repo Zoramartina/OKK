@@ -1,23 +1,27 @@
 # 直播源清洗报告
 
-生成时间：2026-12-22 09:54 (UTC+8)
+生成时间：2026-12-23 08:26 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 1532 |
-| 实测通过 | 486 |
-| 未通过校验（保留待核） | 68 |
-| 本机判定不可达 | 978 |
-| 写入订阅 | 554 |
-| 有效频道数 | 493 |
-| 平均响应 | 1135 ms |
+| 实测通过 | 487 |
+| 未通过校验（保留待核） | 70 |
+| 本机判定不可达 | 975 |
+| 写入订阅 | 557 |
+| 有效频道数 | 494 |
+| 平均响应 | 1219 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
 | 汶川新闻综合 | 播放列表停滞（循环回放） |
-| 东方卫视 | 播放列表停滞（循环回放） |
+| 凤凰香港 | 播放列表停滞（循环回放） |
+| 凤凰香港 | 播放列表停滞（循环回放） |
+| 澳视澳门 | 点播列表（非直播） |
+| 澳视卫星 | 点播列表（非直播） |
+| 华丽翡翠台 | 点播列表（非直播） |
 | 民视 | 非 http(s) 协议（rtmp） |
 | 台视 | 非 http(s) 协议（rtmp） |
 | 中视 | 非 http(s) 协议（rtmp） |
@@ -42,10 +46,6 @@
 | NewTV 怡伴健康 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 潮妈辣婆 | IPv6 源，Actions 无 IPv6 无法校验 |
 | NewTV 军旅剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 军事评论 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 中国功夫 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 农业致富 | IPv6 源，Actions 无 IPv6 无法校验 |
-| NewTV 家庭剧场 | IPv6 源，Actions 无 IPv6 无法校验 |
 
 ## 本机判定不可达（节选）
 
@@ -55,6 +55,7 @@
 | CCTV-16 | 返回非流内容 | `http://74.91.26.218:82/live/cctv16hd.m3u8` |
 | CCTV4K真4K | 连接被拒 | `http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8` |
 | CEC国际健康 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv4.m3u8` |
+| CEC国际教育 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv3.m3u8` |
 | CEC国际旅游 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv2.m3u8` |
 | CEC汉语文化 | 连接超时 | `http://play.cec-tv.com.cn/channel/cec-tv1.m3u8` |
 | 安多卫视 | 域名解析失败 | `https://liveout.xntv.tv/a65jur/96iln2.m3u8` |
@@ -71,8 +72,6 @@
 | 黑龙江文体 | URLError | `https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8` |
 | 黑龙江都市 | URLError | `https://idclive.hljtv.com:4430/live/dushi_hd.m3u8` |
 | 绍兴电视台公共 | 连接超时 | `http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6` |
-| 萧山生活 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8` |
-| 诸暨新闻综合 | TLS 握手失败 | `https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8` |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） | `http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8` |
@@ -111,29 +110,30 @@
 | ViuTVsix | 域名解析失败 | `http://cdn10.123.rr.kg/163189/viu6/` |
 | 三立新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8` |
 | 东森新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8` |
-| … | 另有 918 条 | |
+| 中天新闻 | 复核仍失败（HTTP 403（限流/地区限制）） | `https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8` |
+| … | 另有 915 条 | |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| 连接超时 | 237 |
-| HTTP 404 | 158 |
+| 连接超时 | 232 |
+| HTTP 404 | 159 |
 | 连接被拒 | 129 |
-| 域名解析失败 | 93 |
-| 复核仍失败（HTTP 403（限流/地区限制）） | 86 |
-| TLS 握手失败 | 75 |
-| URLError | 63 |
+| 域名解析失败 | 94 |
+| 复核仍失败（HTTP 403（限流/地区限制）） | 89 |
+| TLS 握手失败 | 72 |
+| URLError | 64 |
 | HTTP 500 | 42 |
-| 返回非流内容 | 32 |
+| 返回非流内容 | 31 |
 | HTTP 502 | 23 |
 | HTTP 302 | 16 |
 | HTTP 418 | 8 |
-| HTTP 523 | 6 |
+| HTTP 523 | 5 |
 | HTTP 400 | 3 |
 | HTTP 503 | 2 |
 
-完整逐条清单见 `removed.tsv`（978 条）。
+完整逐条清单见 `removed.tsv`（975 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。
 
 ## 判定边界
