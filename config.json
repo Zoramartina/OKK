@@ -1,7 +1,8 @@
 {
   "inputs": [
-    "source"
+    "source/curated.m3u"
   ],
+  "_inputs_说明": "只读这一个文件，避免 source/ 里混进归档副本被一起扫描；新增源文件要显式列进来。",
   "_remote_说明": "补充源当前关闭。混入后单次扫描量翻倍，出口 IP 会被限流，403 误判率飙升；需要时再往数组里填地址。",
   "remote": [],
   "output_dir": "dist",
@@ -80,6 +81,7 @@
   "drop_unverified": true,
   "_drop_ci_说明": "Actions 出口 IP 在境外，会把只允许大陆访问的源误判为失败。CI 上自动保持保守策略，不删除。",
   "drop_unverified_in_ci": false,
+  "_ci_prune_说明": "CI 上仍按保守策略保留超时/403，但 404、返回网页、点播列表、循环回放这类硬失败照常剔除并回写 tv.m3u。",
   "_recheck_说明": "整轮结束后冷却，用条目自带 UA/Referer 低速复核软失败。浏览器 UA 反而更差，不能换。",
   "soft_recheck_rounds": 1,
   "soft_recheck_workers": 4,
@@ -88,5 +90,6 @@
   "batch_pause": 5,
   "probe_bytes": 65536,
   "_限速_说明": "每批 50 条、批间冷却 5 秒。连续打几千条会让出口 IP 被限流，之后所有源都返回 403，是误判的最大来源。",
-  "_本次核实_说明": "2026-11-07 用 verify_config.json 只核实主源 1287 条；本文件是常态配置。"
+  "_本次核实_说明": "2026-11-07 用 verify_config.json 只核实主源 1287 条；本文件是常态配置。",
+  "ci_prune_hard_dead": true
 }

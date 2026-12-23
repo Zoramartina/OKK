@@ -1,0 +1,48 @@
+分组	频道	地址	结果	状态码	耗时	备注
+央视频道	CCTV-1	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8	LIVE	200	159	seq 1793062305->1793062306
+央视频道	CCTV-2	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8	LIVE	200	173	seq 1793064009->1793064010
+央视频道	CCTV-3	http://107.150.60.122/live/cctv3hd.m3u8	LIVE	200	801	seq 164056->164057
+央视频道	CCTV-4	https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8	LIVE	200	1865	seq 464457->464458
+央视频道	CCTV-5	http://107.150.60.122/live/cctv5hd.m3u8	LIVE	200	1783	seq 147125->147126
+央视频道	CCTV-6	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd	LIVE	200	2599	seq 2074->2075
+央视频道	CCTV-7	http://107.150.60.122/live/cctv7hd.m3u8	LIVE	200	833	seq 12453->12455
+央视频道	CCTV-8	http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0	LIVE	200	92	seq 23068695->23068696
+央视频道	CCTV-9	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8	FROZEN	200	61	seq 1793063291->1793063291
+央视频道	CCTV-10	https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8	LIVE	200	322	seq 94481181->94481183
+央视频道	CCTV-11	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8	LIVE	200	89	seq 1793063007->1793063008
+央视频道	CCTV-12	http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0	LIVE	200	85	seq 23042718->23042720
+央视频道	CCTV-13	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8	LIVE	200	54	seq 1793064024->1793064025
+央视频道	CCTV-14	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8	LIVE	200	59	seq 1793060112->1793060113
+央视频道	CCTV-15	http://gmxw.7766.org:808/hls/102/index.m3u8	LIVE	200	126	seq 4026->4027
+央视频道	CCTV-16	http://gmxw.7766.org:808/hls/169/index.m3u8	LIVE	200	80	seq 4026->4028
+央视频道	CCTV-17	http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8	FROZEN	200	116	seq 1793063035->1793063035
+央视频道	CCTV-5+	http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009	LIVE	200	796	seq 142621->142622
+央视频道	CCTV4K真4K	http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k	LIVE	200	1336	seq 176892->176893
+央视频道	CEC国际健康	http://play.cec-tv.com.cn/channel/cec-tv4.m3u8	LIVE	200	153	seq 35937->35938
+央视频道	CEC国际教育	http://play.cec-tv.com.cn/channel/cec-tv3.m3u8	LIVE	200	108	seq 35994->35996
+央视频道	CEC国际旅游	http://play.cec-tv.com.cn/channel/cec-tv2.m3u8	LIVE	200	56	seq 36037->36038
+央视频道	CEC汉语文化	http://play.cec-tv.com.cn/channel/cec-tv1.m3u8	LIVE	200	58	seq 36050->36051
+央视频道	CGTN法语	http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8	LIVE	200	100	seq 9291000->9291001
+央视频道	CGTN纪录	https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8	LIVE	200	179	seq 30056->30058
+央视频道	CGTN英语	https://0472.org/hls/cgtn.m3u8	LIVE	200	565	seq 1797886584->1797886585
+央视频道	CGTN西语	https://0472.org/hls/cgtnx.m3u8	LIVE	200	637	seq 9291001->9291002
+央视频道	CGTN阿语	https://0472.org/hls/cgtna.m3u8	LIVE	200	671	seq 884285->884287
+港澳台频道	Astro欢喜台	https://cdn3.indevs.in/stream/live/hxt/	LIVE	200	762	seq 2935->2936
+港澳台频道	HOY TV	https://fast.hidns.vip/163189/hoy	LIVE	200	944	seq 78892->78893
+港澳台频道	HOY资讯台	https://fast.hidns.vip/163189/hoy78	LIVE	200	509	seq 144396->144397
+港澳台频道	RTHK31	https://fast.hidns.vip/163189/rthk31	LIVE	200	727	seq 174774->174776
+港澳台频道	RTHK32	https://fast.hidns.vip/163189/rthk32	LIVE	200	853	seq 174811->174812
+港澳台频道	TVB Plus	https://cdn3.indevs.in/stream/tvb/tvbp/	LIVE	200	585	seq 2711->2713
+港澳台频道	TVBS Asia	http://38.64.72.148/hls/modn/list/4005/playlist.m3u8	LIVE	200	295	seq 14757->14758
+港澳台频道	TVB星河	https://cdn3.indevs.in/stream/live/tvbxh/	LIVE	200	884	seq 2937->2938
+港澳台频道	人间卫视	https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8	LIVE	200	344	seq 5821->5823
+港澳台频道	千禧经典台	https://cdn3.indevs.in/stream/live/tvbc/	LIVE	200	825	seq 2937->2939
+港澳台频道	台视新闻	http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8	LIVE	200	528	seq 12319->12320
+港澳台频道	唯心電視	https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8	LIVE	200	903	seq 20199->20200
+港澳台频道	大立电视台	http://www.dalitv.com.tw:4568/live/dali/index.m3u8	LIVE	200	1226	seq 165845->165846
+港澳台频道	好消息综合台	https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8	LIVE	200	1429	seq 3203->3204
+港澳台频道	明珠台	https://cdn3.indevs.in/stream/tvb/mzt/	LIVE	200	860	seq 3587->3588
+港澳台频道	澳门莲花	https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8	LIVE	200	562	seq 94481193->94481195
+港澳台频道	翡翠台	https://cdn3.indevs.in/stream/tvb/fct/	FROZEN	200	711	seq 278->278
+港澳台频道	香港卫视	http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8	SOFT	403	168	限流/地区限制
+凤凰卫视	凤凰香港	http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk	LIVE	200	1052	seq 1797995221->1797995228

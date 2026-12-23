@@ -50,6 +50,22 @@ SSL_CTX.verify_mode = ssl.CERT_NONE
 
 _DNS_CACHE: dict[str, str] = {}
 
+# 这些失败拿到的是「明确的内容」而不是「连不上」：404/410、返回网页、点播列表、
+# 序列号不动的僵尸列表。换网络、换地区结论不变，CI 上也可以安全剔除。
+# 超时、403/429、域名解析失败、TLS 握手失败则可能是地区限制，只能算待核。
+_HARD_DEAD_PREFIXES = (
+    "HTTP 404", "HTTP 410", "返回非流内容",
+    "点播列表（非直播）", "播放列表停滞（循环回放）",
+)
+
+
+def _hard_dead(entry: "Entry") -> bool:
+    note = (entry.note or "").strip()
+    if note.startswith("复核仍失败（") and note.endswith("）"):
+        note = note[len("复核仍失败（"):-1].strip()
+    return any(note.startswith(p) for p in _HARD_DEAD_PREFIXES)
+
+
 DEFAULTS = {
     "inputs": ["source"],
     "remote": [],
@@ -73,6 +89,9 @@ DEFAULTS = {
     # CI 上默认关闭：Actions 是境外 IP，会把只允许大陆访问的源整批误删。
     "drop_unverified": True,
     "drop_unverified_in_ci": False,
+    # CI 上虽然不整批删除，但 404 / 返回网页 / 循环回放这类硬失败照样剔掉，
+    # 并且照常回写主订阅，否则 tv.m3u 永远不会更新失效源。
+    "ci_prune_hard_dead": True,
     # 403/429 半数其实是高并发限流误判，整轮结束后冷却再低速复核。
     "soft_recheck_rounds": 2,
     "soft_recheck_workers": 6,
@@ -1049,17 +1068,42 @@ def main() -> int:
     drop = bool(cfg.get("drop_unverified", False)) and (
         not IS_CI or bool(cfg.get("drop_unverified_in_ci", False))
     )
+    # Actions 是境外出口：超时、403/429、DNS 解析失败都可能只是地区限制，不能判死；
+    # 但 404/410、返回网页、点播列表、循环回放是内容层面的硬失败，哪里看都一样，
+    # 照常剔除并回写主订阅，否则自动刷新永远清不掉失效源。
+    ci_prune = (IS_CI and not drop
+                and bool(cfg.get("ci_prune_hard_dead", True)))
+    pruned: list[Entry] = []
+    if ci_prune:
+        for e in entries:
+            if e.state == "verified":
+                continue
+            if _hard_dead(e):
+                pruned.append(e)
+                e.state = "dead"
+            elif e.state == "dead":
+                e.state = "unverified"  # 境外不可达，留待境内复核
+    pruned_ids = {id(e) for e in pruned}
     good = sorted(
-        [e for e in entries if (e.state == "verified" if drop else e.ok)],
+        [e for e in entries
+         if (e.state == "verified" if drop else e.ok) and id(e) not in pruned_ids],
         key=lambda e: e.sort_key,
     )
     good = apply_limit_per_channel(good, int(cfg.get("max_per_channel", 0)))
-    print(f"  策略：{'只留实测通过，失败即剔除' if drop else '保守模式，保留未校验'}")
-    if IS_CI and cfg.get("drop_unverified") and not cfg.get("drop_unverified_in_ci"):
-        print("  Actions 是境外 IP，自动切保守模式，避免把只允许大陆访问的源整批误删")
+    if ci_prune:
+        print(f"  策略：Actions 保守模式 + 硬失败剔除（剔除 {len(pruned)} 条，"
+              "其余境外不可达的保留待核）")
+    else:
+        print(f"  策略：{'只留实测通过，失败即剔除' if drop else '保守模式，保留未校验'}")
+        if IS_CI and cfg.get("drop_unverified") and not cfg.get("drop_unverified_in_ci"):
+            print("  Actions 是境外 IP，自动切保守模式，避免把只允许大陆访问的源整批误删")
 
     write_m3u(out_dir / "all.m3u", good, cfg)
     write_m3u(out_dir / "all_status.m3u", good, cfg, with_status=True)
+
+    if ci_prune and pruned:
+        write_detail(out_dir / "removed.tsv", pruned)
+        print(f"  硬失败移出 {len(pruned)} 条 → removed.tsv")
 
     if drop:
         held = [e for e in entries if e.state == "unverified"]
@@ -1075,14 +1119,8 @@ def main() -> int:
     # 主订阅：只含 source/ 里手工挑选的源，保持原文件名不变，订阅地址不受影响
     local = [e for e in good if e.origin == "local"]
     if cfg.get("primary_output") and local:
-        # CI 上跑的是保守模式，结果里混着大量「境外连不上、境内能播」的源。
-        # 用它覆盖本地确认过的订阅，等于把好源又塞回去，所以直接跳过。
-        if IS_CI and cfg.get("drop_unverified") and not cfg.get("drop_unverified_in_ci"):
-            print(f"  Actions 保守模式：跳过主订阅 {cfg['primary_output']}，"
-                  "避免用境外 IP 的结果覆盖本地确认版")
-        else:
-            write_m3u(root / cfg["primary_output"], local, cfg)
-            print(f"  主订阅 {cfg['primary_output']}：{len(local)} 条")
+        write_m3u(root / cfg["primary_output"], local, cfg)
+        print(f"  主订阅 {cfg['primary_output']}：{len(local)} 条")
 
     groups = sorted({e.group for e in good if e.group})
     if cfg.get("group_files", True):
