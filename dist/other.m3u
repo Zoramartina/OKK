@@ -1,20 +1,12 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 
 #其他频道
-#EXTINF:-1 tvg-name="AOD" group-title="其他频道",AOD
-http://cdn3.123.rr.kg/stream/live/aod/
-#EXTINF:-1 tvg-name="CH8" group-title="其他频道",CH8
-http://cdn6.123.rr.kg/163189/ch8
-#EXTINF:-1 tvg-name="CHU" group-title="其他频道",CHU
-http://cdn6.123.rr.kg/163189/chu
 #EXTINF:-1 tvg-name="Goal TV" group-title="其他频道",Goal TV
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 #EXTINF:-1 tvg-name="JC乡村频道" group-title="其他频道",JC乡村频道
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8
 #EXTINF:-1 tvg-name="MTRSPT" group-title="其他频道",MTRSPT
 https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
-#EXTINF:-1 tvg-name="RMTV" group-title="其他频道",RMTV
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 #EXTINF:-1 tvg-name="WOF 1" group-title="其他频道",WOF 1
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-name="iQIYI" group-title="其他频道",iQIYI
@@ -29,11 +21,17 @@ http://120.76.248.139/live/bfgd/4200000229.m3u8
 http://120.76.248.139/live/bfgd/4200000249.m3u8
 #EXTINF:-1 tvg-name="梨园频道" group-title="其他频道",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=ebea42451370372b34e6343654e5d4d6&wsTime=1791193106
-#EXTINF:-1 tvg-name="爱奇艺" group-title="其他频道",爱奇艺
-http://cdn3.123.rr.kg/stream/live/iqiyi/
 #EXTINF:-1 tvg-name="环球旅游" group-title="其他频道",环球旅游
 http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-name="环球电视" group-title="其他频道",环球电视
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
 #EXTINF:-1 tvg-name="长江大桥" group-title="其他频道",长江大桥
 https://nklive2.nbs.cn/hls/292e69b9-9ca1-4908-bba0-32438dd7c464/index.m3u8
+#EXTINF:-1 tvg-name="AOD" group-title="其他频道",AOD
+http://cdn3.123.rr.kg/stream/live/aod/
+#EXTINF:-1 tvg-name="CH8" group-title="其他频道",CH8
+http://cdn6.123.rr.kg/163189/ch8
+#EXTINF:-1 tvg-name="CHU" group-title="其他频道",CHU
+http://cdn6.123.rr.kg/163189/chu
+#EXTINF:-1 tvg-name="爱奇艺" group-title="其他频道",爱奇艺
+http://cdn3.123.rr.kg/stream/live/iqiyi/

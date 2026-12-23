@@ -1,5 +1,9 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 
+#凤凰卫视
+#EXTINF:-1 tvg-name="凤凰香港" group-title="凤凰卫视",凤凰香港
+http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
+
 #港澳台频道
 #EXTINF:-1 tvg-name="Astro欢喜台" group-title="港澳台频道",Astro欢喜台
 https://cdn3.indevs.in/stream/live/hxt/
@@ -27,8 +31,6 @@ http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-name="大立电视台" group-title="港澳台频道",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-name="好消息综合台" group-title="港澳台频道",好消息综合台
-https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
 #EXTINF:-1 tvg-name="明珠台" group-title="港澳台频道",明珠台
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-name="澳门莲花" group-title="港澳台频道",澳门莲花
@@ -37,7 +39,5 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-name="香港卫视" group-title="港澳台频道" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" http-referer="http://www.hkstv.tv/",香港卫视
 http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-
-#凤凰卫视
-#EXTINF:-1 tvg-name="凤凰香港" group-title="凤凰卫视",凤凰香港
-http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
+#EXTINF:-1 tvg-name="好消息综合台" group-title="港澳台频道",好消息综合台
+https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
