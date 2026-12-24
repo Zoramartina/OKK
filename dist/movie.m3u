@@ -25,8 +25,6 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-name="Showtime Family Zone (720p)" group-title="电影频道",Showtime Family Zone (720p)
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-#EXTINF:-1 tvg-name="Universal Cinema (1080p)" group-title="电影频道",Universal Cinema (1080p)
-http://168.196.127.137:6001/play/a09b/index.m3u8
 #EXTINF:-1 tvg-name="华数动作影院" group-title="电影频道",华数动作影院
 http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="周星驰2专场" group-title="电影频道",周星驰2专场
@@ -39,6 +37,8 @@ https://cdn3.indevs.in/stream/live/ccm/
 https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDYMPP360.m3u8
 #EXTINF:-1 tvg-name="美亚C+" group-title="电影频道",美亚C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="电影频道",重温经典
+http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 tvg-name="长影频道" group-title="电影频道",长影频道
 http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 #EXTINF:-1 tvg-name="韩国电影1" group-title="电影频道",韩国电影1
@@ -63,6 +63,8 @@ http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_999_1080P_t10/c59_fast_99
 http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_949_1080P_t10/c58_fast_949_1080P_t10.m3u8?d
 #EXTINF:-1 tvg-name="NewTV爱情剧场" group-title="电影频道",NewTV爱情剧场
 http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c59_fast_967_1080P_t10.m3u8?d
+#EXTINF:-1 tvg-name="Universal Cinema (1080p)" group-title="电影频道",Universal Cinema (1080p)
+http://168.196.127.137:6001/play/a09b/index.m3u8
 #EXTINF:-1 tvg-name="天映新加坡" group-title="电影频道",天映新加坡
 http://cdn10.123.rr.kg/163189/typd/
 #EXTINF:-1 tvg-name="天映经典台" group-title="电影频道",天映经典台
@@ -71,7 +73,5 @@ http://cdn3.123.rr.kg/stream/live/ccm/
 http://cdn10.123.rr.kg/163189/ccm/
 #EXTINF:-1 tvg-name="天映频道" group-title="电影频道",天映频道
 http://cdn3.123.rr.kg/stream/live/typd/
-#EXTINF:-1 tvg-name="重温经典" group-title="电影频道",重温经典
-http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 tvg-name="黄金华剧台(WebVTT字幕)" group-title="电影频道",黄金华剧台(WebVTT字幕)
 http://cdn10.123.rr.kg/163189/hjhjt/

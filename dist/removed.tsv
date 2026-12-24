@@ -1,10 +1,13 @@
 状态	频道	分组	响应ms	速度kbps	备注	地址
-dead	Fox Sports (1080p)	体育·赛事台	391	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-dead	Golf Channel (United States) (576p)	体育·赛事台	693	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
-dead	RMTV	其他频道	379	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-dead	山东教育	地方·山东	2148	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
-dead	海南公共	地方·海南	858	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-dead	海南少儿	地方·海南	663	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
-dead	海南新闻	地方·海南	688	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-dead	Red Bull TV	海外频道	200	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-dead	美亚电影	电影频道	106	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+dead	Fox Sports (1080p)	体育·赛事台	267	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+dead	Golf Channel (United States) (576p)	体育·赛事台	820	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
+dead	RMTV	其他频道	478	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+dead	海南卫视	卫视频道	1064	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+dead	山东教育	地方·山东	1813	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+dead	海南公共	地方·海南	1061	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
+dead	海南少儿	地方·海南	791	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
+dead	海南文旅	地方·海南	800	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
+dead	海南新闻	地方·海南	1061	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
+dead	海南自贸	地方·海南	1070	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
+dead	Red Bull TV	海外频道	118	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+dead	美亚电影	电影频道	130	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
