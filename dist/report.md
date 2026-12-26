@@ -1,21 +1,25 @@
 # 直播源清洗报告
 
-生成时间：2026-12-26 07:27 (UTC+8)
+生成时间：2026-12-27 06:45 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 308 |
-| 实测通过 | 236 |
-| 未通过校验（保留待核） | 58 |
+| 实测通过 | 231 |
+| 未通过校验（保留待核） | 63 |
 | 本机判定不可达 | 14 |
 | 写入订阅 | 294 |
 | 有效频道数 | 294 |
-| 平均响应 | 1590 ms |
+| 平均响应 | 1226 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
+| CEC国际健康 | 连接超时 |
+| CEC国际教育 | 连接超时 |
+| CEC国际旅游 | 连接超时 |
+| CEC汉语文化 | 连接超时 |
 | 安多卫视 | 域名解析失败 |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 黑龙江卫视 | URLError |
@@ -42,10 +46,6 @@
 | 广元公共 | 连接超时 |
 | 广元综合 | 连接超时 |
 | 旺苍新闻综合 | URLError |
-| 朝天综合 | 连接超时 |
-| 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| 西宁新闻综合 | 域名解析失败 |
 
 ## 本机判定不可达（节选）
 
@@ -53,13 +53,13 @@
 | --- | --- | --- |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
-| 南宁影视娱乐 | 播放列表停滞（循环回放） | `http://hls.nntv.cn/nnlive/YSYL_244.m3u8` |
 | 海南公共 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd` |
 | 海南少儿 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=sepd` |
 | 海南文旅 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
 | 海南新闻 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
 | 海南自贸 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
 | 天祝综合 | 播放列表停滞（循环回放） | `https://play.kankanlive.com/live/1656487214793905.m3u8` |
+| 西峰综合 | 播放列表停滞（循环回放） | `https://play.kankanlive.com/live/1683944827526991.m3u8` |
 | Fox Sports (1080p) | HTTP 404 | `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8` |
 | Golf Channel (United States) (576p) | HTTP 404 | `https://tvsen6.aynaott.com/golfchannel/index.m3u8` |
 | 美亚电影 | 返回非流内容 | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
