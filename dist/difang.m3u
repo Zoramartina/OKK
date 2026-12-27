@@ -149,6 +149,8 @@ http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 #地方·甘肃
 #EXTINF:-1 tvg-name="永昌综合" group-title="地方·甘肃",永昌综合
 https://play.kankanlive.com/live/1652755738635915.m3u8
+#EXTINF:-1 tvg-name="西峰综合" group-title="地方·甘肃",西峰综合
+https://play.kankanlive.com/live/1683944827526991.m3u8
 
 #地方·福建
 #EXTINF:-1 tvg-name="云霄综合" group-title="地方·福建",云霄综合
@@ -237,6 +239,14 @@ http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
 #地方·浙江
 #EXTINF:-1 tvg-name="绍兴电视台公共" group-title="地方·浙江",绍兴电视台公共
 http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+
+#地方·海南
+#EXTINF:-1 tvg-name="海南公共" group-title="地方·海南",海南公共
+http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
+#EXTINF:-1 tvg-name="海南文旅" group-title="地方·海南",海南文旅
+http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
+#EXTINF:-1 tvg-name="海南新闻" group-title="地方·海南",海南新闻
+http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
 
 #地方·青海
 #EXTINF:-1 tvg-name="西宁新闻综合" group-title="地方·青海",西宁新闻综合

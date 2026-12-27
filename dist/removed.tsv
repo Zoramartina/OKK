@@ -1,15 +1,11 @@
 状态	频道	分组	响应ms	速度kbps	备注	地址
-dead	Fox Sports (1080p)	体育·赛事台	424	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-dead	Golf Channel (United States) (576p)	体育·赛事台	794	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
-dead	RMTV	其他频道	406	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-dead	海南卫视	卫视频道	401	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-dead	山东教育	地方·山东	2168	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
-dead	海南公共	地方·海南	405	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-dead	海南少儿	地方·海南	370	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
-dead	海南文旅	地方·海南	389	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
-dead	海南新闻	地方·海南	358	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-dead	海南自贸	地方·海南	385	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
-dead	天祝综合	地方·甘肃	6387	0.0	播放列表停滞（循环回放）	https://play.kankanlive.com/live/1656487214793905.m3u8
-dead	西峰综合	地方·甘肃	4379	1788.9	播放列表停滞（循环回放）	https://play.kankanlive.com/live/1683944827526991.m3u8
-dead	Red Bull TV	海外频道	239	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-dead	美亚电影	电影频道	60	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+dead	Fox Sports (1080p)	体育·赛事台	322	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+dead	Golf Channel (United States) (576p)	体育·赛事台	782	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
+dead	RMTV	其他频道	438	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+dead	海南卫视	卫视频道	3772	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+dead	山东教育	地方·山东	2131	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+dead	海南少儿	地方·海南	1832	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
+dead	海南自贸	地方·海南	3881	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
+dead	天祝综合	地方·甘肃	6940	0.0	播放列表停滞（循环回放）	https://play.kankanlive.com/live/1656487214793905.m3u8
+dead	Red Bull TV	海外频道	136	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+dead	美亚电影	电影频道	126	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
