@@ -1,17 +1,14 @@
 状态	频道	分组	响应ms	速度kbps	备注	地址
-dead	Fox Sports (1080p)	体育·赛事台	318	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-dead	Golf Channel (United States) (576p)	体育·赛事台	815	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
-dead	RMTV	其他频道	359	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-dead	海南卫视	卫视频道	840	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-dead	山东教育	地方·山东	3369	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
-dead	任丘综合	地方·河北	1692	0.0	播放列表停滞（循环回放）	https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
-dead	海南公共	地方·海南	657	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-dead	海南少儿	地方·海南	955	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
-dead	海南文旅	地方·海南	529	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
-dead	海南新闻	地方·海南	962	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-dead	海南自贸	地方·海南	885	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
-dead	天祝综合	地方·甘肃	7096	0.0	播放列表停滞（循环回放）	https://play.kankanlive.com/live/1656487214793905.m3u8
-dead	西峰综合	地方·甘肃	7221	0.0	播放列表停滞（循环回放）	https://play.kankanlive.com/live/1683944827526991.m3u8
-dead	重庆新闻	地方·重庆	87	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
-dead	Red Bull TV	海外频道	249	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-dead	美亚电影	电影频道	135	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+dead	Fox Sports (1080p)	体育·赛事台	291	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+dead	Golf Channel (United States) (576p)	体育·赛事台	821	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
+dead	RMTV	其他频道	516	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+dead	海南卫视	卫视频道	1008	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+dead	山东教育	地方·山东	1526	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+dead	海南公共	地方·海南	1005	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
+dead	海南少儿	地方·海南	960	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
+dead	海南文旅	地方·海南	1237	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
+dead	海南新闻	地方·海南	774	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
+dead	海南自贸	地方·海南	947	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
+dead	重庆新闻	地方·重庆	96	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
+dead	Red Bull TV	海外频道	185	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+dead	美亚电影	电影频道	139	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
