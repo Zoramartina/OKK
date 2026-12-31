@@ -1,309 +1,309 @@
 状态	频道	分组	响应ms	速度kbps	备注	地址
-dead	Fox Sports (1080p)	体育·赛事台	291	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-dead	Golf Channel (United States) (576p)	体育·赛事台	821	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
-dead	RMTV	其他频道	516	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-dead	海南卫视	卫视频道	1008	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-dead	山东教育	地方·山东	1526	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
-dead	海南公共	地方·海南	1005	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-dead	海南少儿	地方·海南	960	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
-dead	海南文旅	地方·海南	1237	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
-dead	海南新闻	地方·海南	774	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-dead	海南自贸	地方·海南	947	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
-dead	重庆新闻	地方·重庆	96	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
-dead	Red Bull TV	海外频道	185	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-dead	美亚电影	电影频道	139	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
-unverified	BEK TV Sports West	体育·赛事台	281	0.0	HTTP 421	https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+dead	Fox Sports (1080p)	体育·赛事台	275	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+dead	Golf Channel (United States) (576p)	体育·赛事台	861	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
+dead	RMTV	其他频道	505	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+dead	海南卫视	卫视频道	1004	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+dead	山东教育	地方·山东	2020	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+dead	海南公共	地方·海南	1066	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
+dead	海南少儿	地方·海南	559	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
+dead	海南文旅	地方·海南	1287	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
+dead	海南新闻	地方·海南	554	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
+dead	海南自贸	地方·海南	814	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
+dead	重庆新闻	地方·重庆	120	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
+dead	CEC国际教育	央视频道	1389	0.0	HTTP 404	http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
+dead	Red Bull TV	海外频道	156	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+dead	美亚电影	电影频道	113	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+unverified	BEK TV Sports West	体育·赛事台	191	0.0	HTTP 421	https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 unverified	EuroSport1	体育·赛事台	6006	0.0	连接超时	http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
-unverified	KTV Sport Plus	体育·赛事台	21	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-unverified	AOD	其他频道	290	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/aod/
-unverified	CH8	其他频道	356	0.0	域名解析失败	http://cdn6.123.rr.kg/163189/ch8
-unverified	CHU	其他频道	332	0.0	域名解析失败	http://cdn6.123.rr.kg/163189/chu
-unverified	三农	其他频道	1978	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
-unverified	爱奇艺	其他频道	334	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/iqiyi/
-unverified	安多卫视	卫视频道	398	0.0	域名解析失败	https://liveout.xntv.tv/a65jur/96iln2.m3u8
-unverified	湖南卫视4K	卫视频道	858	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://101.35.240.114:88/live.php?id=湖南卫视4K
-unverified	黑龙江卫视	卫视频道	6002	0.0	URLError	https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-unverified	易门综合	地方·云南	761	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m3u8
-unverified	通海电视台	地方·云南	958	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c.m3u8
-unverified	剑阁综合	地方·四川	6268	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
-unverified	广元公共	地方·四川	6290	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
-unverified	广元综合	地方·四川	6226	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
-unverified	旺苍新闻综合	地方·四川	6007	0.0	URLError	http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
-unverified	朝天综合	地方·四川	6015	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
-unverified	宁夏公共	地方·宁夏	1071	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8
-unverified	宁夏文旅	地方·宁夏	1019	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8
-unverified	河北公共	地方·河北	10315	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbgg
-unverified	河北农民	地方·河北	10429	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=nmpd
-unverified	河北少儿	地方·河北	9799	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=sekj
-unverified	河北影视	地方·河北	9810	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbys
-unverified	河北经济	地方·河北	9815	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=jjsh
-unverified	河北都市	地方·河北	9800	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbds
-unverified	新野综合	地方·河南	24	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
-unverified	永城综合	地方·河南	24	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
-unverified	荥阳综合	地方·河南	30	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
-unverified	绍兴电视台公共	地方·浙江	6330	0.0	连接超时	http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-unverified	天祝综合	地方·甘肃	80	0.0	域名解析失败	https://play.kankanlive.com/live/1656487214793905.m3u8
-unverified	永昌综合	地方·甘肃	54	0.0	域名解析失败	https://play.kankanlive.com/live/1652755738635915.m3u8
-unverified	西峰综合	地方·甘肃	23	0.0	域名解析失败	https://play.kankanlive.com/live/1683944827526991.m3u8
-unverified	西宁新闻综合	地方·青海	238	0.0	域名解析失败	https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd
-unverified	哈尔滨娱乐	地方·黑龙江	226	0.0	URLError	https://stream.hrbtv.net/ylpd/sd/live.m3u8
-unverified	哈尔滨影视	地方·黑龙江	100	0.0	URLError	http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-unverified	哈尔滨新闻综合	地方·黑龙江	89	0.0	URLError	http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
-unverified	哈尔滨生活	地方·黑龙江	62	0.0	URLError	http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-unverified	哈尔滨资讯	地方·黑龙江	129	0.0	URLError	http://stream.hrbtv.net/zxpd/sd/live.m3u8
-unverified	哈尔滨都市咨询	地方·黑龙江	84	0.0	URLError	http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
-unverified	黑龙江农业科教频道	地方·黑龙江	6004	0.0	URLError	https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
-unverified	黑龙江文体	地方·黑龙江	6001	0.0	URLError	https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
+unverified	KTV Sport Plus	体育·赛事台	168	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+unverified	AOD	其他频道	207	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/aod/
+unverified	CH8	其他频道	71	0.0	域名解析失败	http://cdn6.123.rr.kg/163189/ch8
+unverified	CHU	其他频道	66	0.0	域名解析失败	http://cdn6.123.rr.kg/163189/chu
+unverified	三农	其他频道	2173	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce
+unverified	爱奇艺	其他频道	209	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/iqiyi/
+unverified	东方卫视4K	卫视频道	48113	0.0	连接超时	https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+unverified	安多卫视	卫视频道	502	0.0	域名解析失败	https://liveout.xntv.tv/a65jur/96iln2.m3u8
+unverified	湖南卫视4K	卫视频道	622	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://101.35.240.114:88/live.php?id=湖南卫视4K
+unverified	黑龙江卫视	卫视频道	6007	0.0	URLError	https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+unverified	易门综合	地方·云南	936	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://zb-live.ynurl.com/yimen/3b75a2f9-7941-46b7-992d-a9796fbca5fe.m3u8
+unverified	通海电视台	地方·云南	1033	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://zb-live.ynurl.com/tonghai/3bfe3a9e-48e6-4c1e-8770-1df66447cc6c.m3u8
+unverified	剑阁综合	地方·四川	6269	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
+unverified	广元公共	地方·四川	6178	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
+unverified	广元综合	地方·四川	6274	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+unverified	旺苍新闻综合	地方·四川	6002	0.0	URLError	http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
+unverified	朝天综合	地方·四川	6274	0.0	连接超时	https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
+unverified	宁夏公共	地方·宁夏	1161	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8
+unverified	宁夏文旅	地方·宁夏	1129	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8
+unverified	河北公共	地方·河北	10084	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbgg
+unverified	河北农民	地方·河北	9797	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=nmpd
+unverified	河北少儿	地方·河北	10259	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=sekj
+unverified	河北影视	地方·河北	9687	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbys
+unverified	河北经济	地方·河北	10237	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=jjsh
+unverified	河北都市	地方·河北	9566	0.0	HTTP 302	http://1.94.31.214/php/hebei.php?id=hbds
+unverified	新野综合	地方·河南	284	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+unverified	永城综合	地方·河南	32	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+unverified	荥阳综合	地方·河南	18	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
+unverified	绍兴电视台公共	地方·浙江	6092	0.0	连接超时	http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+unverified	天祝综合	地方·甘肃	46	0.0	域名解析失败	https://play.kankanlive.com/live/1656487214793905.m3u8
+unverified	永昌综合	地方·甘肃	38	0.0	域名解析失败	https://play.kankanlive.com/live/1652755738635915.m3u8
+unverified	西峰综合	地方·甘肃	10	0.0	域名解析失败	https://play.kankanlive.com/live/1683944827526991.m3u8
+unverified	西宁新闻综合	地方·青海	8	0.0	域名解析失败	https://liveout.xntv.tv/a65jur/96iln2.m3u8?zqinghd
+unverified	哈尔滨娱乐	地方·黑龙江	96	0.0	URLError	https://stream.hrbtv.net/ylpd/sd/live.m3u8
+unverified	哈尔滨影视	地方·黑龙江	105	0.0	URLError	http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+unverified	哈尔滨新闻综合	地方·黑龙江	108	0.0	URLError	http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+unverified	哈尔滨生活	地方·黑龙江	127	0.0	URLError	http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+unverified	哈尔滨资讯	地方·黑龙江	100	0.0	URLError	http://stream.hrbtv.net/zxpd/sd/live.m3u8
+unverified	哈尔滨都市咨询	地方·黑龙江	94	0.0	URLError	http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
+unverified	黑龙江农业科教频道	地方·黑龙江	6007	0.0	URLError	https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+unverified	黑龙江文体	地方·黑龙江	6007	0.0	URLError	https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
 unverified	黑龙江都市	地方·黑龙江	6007	0.0	URLError	https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
-unverified	20 Minutes TV	海外频道	83	0.0	域名解析失败	https://live-20minutestv.digiteka.com/1961167769/tracks-v2a1/mono.ts.m3u8
-unverified	ABC News Live	海外频道	91	0.0	HTTP 504	https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
-unverified	好消息综合台	港澳台频道	80	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-unverified	AXN Black	电影频道	6006	0.0	连接超时	http://85.14.32.26:8800/udp/239.100.10.17:5000
-unverified	CHC电影	电影频道	239	0.0	连接被拒	http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
+unverified	20 Minutes TV	海外频道	12	0.0	域名解析失败	https://live-20minutestv.digiteka.com/1961167769/tracks-v2a1/mono.ts.m3u8
+unverified	ABC News Live	海外频道	41	0.0	HTTP 504	https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
+unverified	好消息综合台	港澳台频道	84	0.0	复核仍失败（HTTP 403（限流/地区限制））	https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
+unverified	AXN Black	电影频道	6001	0.0	连接超时	http://85.14.32.26:8800/udp/239.100.10.17:5000
+unverified	CHC电影	电影频道	248	0.0	连接被拒	http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 unverified	FILMBOX+ Comedy (720p)	电影频道	6006	0.0	连接超时	http://92.114.85.87:8008/play/a009/index.m3u8
-unverified	FILMBOX+ Emotion (720p)	电影频道	6001	0.0	连接超时	http://92.114.85.87:8008/play/a008/index.m3u8
-unverified	NewTV古装剧场	电影频道	1363	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_947_1080P_t10/c58_fast_947_1080P_t10.m3u8?d
-unverified	NewTV大家剧场	电影频道	687	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_975_1080P_t10/c58_fast_975_1080P_t10.m3u8?d
-unverified	NewTV家庭剧场	电影频道	657	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_999_1080P_t10/c59_fast_999_1080P_t10.m3u8?d
-unverified	NewTV泰语剧场	电影频道	830	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_949_1080P_t10/c58_fast_949_1080P_t10.m3u8?d
-unverified	NewTV爱情剧场	电影频道	698	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c59_fast_967_1080P_t10.m3u8?d
-unverified	天映新加坡	电影频道	324	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/typd/
-unverified	天映经典台	电影频道	322	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/ccm/
-unverified	天映经典台2	电影频道	325	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/ccm/
-unverified	天映频道	电影频道	293	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/typd/
-unverified	黄金华剧台(WebVTT字幕)	电影频道	264	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/hjhjt/
-verified	ACI Sport TV	体育·赛事台	556	0.0	低速复核通过	https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-verified	Africa 24 Sport	体育·赛事台	3226	0.0		https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-verified	Bahrain Sports 1	体育·赛事台	1638	1973.3		https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-verified	Bein Sports Extra 2	体育·赛事台	39	0.0		https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-verified	Cricket Gold (1080p)	体育·赛事台	933	0.0		https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-verified	Fox Sports News (1080p)	体育·赛事台	2571	330.3		https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-verified	NBC Sports	体育·赛事台	225	0.0		https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-verified	NBC Sports NOW (1080p)	体育·赛事台	209	0.0		https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-verified	NHL FAST	体育·赛事台	155	0.0		https://nhl-firetv.amagi.tv/playlist1080p.m3u8
-verified	NHL Network (1080p)	体育·赛事台	286	0.0		https://nhl-firetv.amagi.tv/playlist.m3u8
-verified	Oman Sports TV	体育·赛事台	375	0.0		https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-verified	Sports Fishing TV	体育·赛事台	910	0.0		https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
-verified	Trace Sports	体育·赛事台	110	0.0		https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-verified	Willow Sports (1080p)	体育·赛事台	268	0.0		https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-verified	beIN SPORTS XTRA (1080p)	体育·赛事台	132	0.0		https://bein-xtra-bein.amagi.tv/playlist.m3u8
-verified	辽宁体育	体育·赛事台	2072	523.5		http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
-verified	Goal TV	其他频道	1323	0.0		https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-verified	JC乡村频道	其他频道	1738	1011.2		http://live.jinchuanrmt.com:90/live/jcxc.m3u8
-verified	MTRSPT	其他频道	422	0.0		https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
-verified	WOF 1	其他频道	707	0.0		https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
-verified	iQIYI	其他频道	142	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/iqiyi/
-verified	中华特产	其他频道	1809	817.4		http://120.76.248.139/live/bfgd/4200000158.m3u8
-verified	四海钓鱼	其他频道	1553	1227.0		http://120.76.248.139/live/bfgd/4200000229.m3u8
-verified	新视觉HD	其他频道	1731	1215.5		http://120.76.248.139/live/bfgd/4200000249.m3u8
-verified	梨园频道	其他频道	1025	0.0	低速复核通过	https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=ebea42451370372b34e6343654e5d4d6&wsTime=1791193106
-verified	环球旅游	其他频道	1513	1231.4		http://120.76.248.139/live/bfgd/4200000147.m3u8
-verified	环球电视	其他频道	2226	779.9		http://utv1.hqtvzb.com:9999/hls/world.m3u8
-verified	长江大桥	其他频道	1529	0.0		https://nklive2.nbs.cn/hls/292e69b9-9ca1-4908-bba0-32438dd7c464/index.m3u8
-verified	凤凰香港	凤凰卫视	2422	0.0		http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
-verified	三沙卫视	卫视频道	140	0.0		http://107.150.60.122/live/ssws.m3u8
-verified	东南卫视	卫视频道	127	0.0		http://198.204.228.26/live/dnwshd.m3u8
-verified	东方卫视	卫视频道	131	0.0		http://107.150.60.122/live/dfwshd.m3u8
-verified	东方卫视4K	卫视频道	2188	924.7		https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-verified	云南卫视	卫视频道	103	0.0		http://107.150.60.122/live/ynwshd.m3u8
-verified	农林卫视	卫视频道	1655	1218.4		http://120.76.248.139/live/bfgd/4200000122.m3u8
-verified	北京卫视	卫视频道	127	0.0		http://107.150.60.122/live/bjwshd.m3u8
-verified	吉林卫视	卫视频道	131	0.0		http://107.150.60.122/live/jlwshd.m3u8
-verified	四川卫视	卫视频道	131	0.0		http://107.150.60.122/live/scwshd.m3u8
-verified	天津卫视	卫视频道	121	0.0		http://107.150.60.122/live/tjwshd.m3u8
-verified	宁夏卫视	卫视频道	1691	744.3		http://120.76.248.139/live/bfgd/4200000118.m3u8
-verified	安徽卫视	卫视频道	122	0.0		http://107.150.60.122/live/ahwshd.m3u8
-verified	山东卫视	卫视频道	124	0.0		http://107.150.60.122/live/sdwshd.m3u8
-verified	山西卫视	卫视频道	106	0.0		http://107.150.60.122/live/sxwshd.m3u8
-verified	广东卫视	卫视频道	128	0.0		http://107.150.60.122/live/gdwshd.m3u8
-verified	广西卫视	卫视频道	118	0.0		http://107.150.60.122/live/gxwshd.m3u8
-verified	延边卫视	卫视频道	1185	0.0	低速复核通过	https://srs.iyb983.cn/video/CYS/index.m3u8
-verified	江苏卫视	卫视频道	127	0.0		http://198.204.228.26/live/jswshd.m3u8
-verified	江苏卫视4K	卫视频道	3864	0.0	直连流	http://8.138.7.223/tv/jsws4k.php
-verified	江西卫视	卫视频道	123	0.0		http://107.150.60.122/live/jxwshd.m3u8
-verified	河北卫视	卫视频道	1850	1963.6		https://event.pull.hebtv.com/live/live101.m3u8
-verified	河南卫视	卫视频道	110	0.0		http://107.150.60.122/live/hawshd.m3u8
-verified	浙江卫视	卫视频道	212	0.0		https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-verified	浙江卫视4K	卫视频道	2192	1375.2		http://101.35.240.114:88/live.php?id=浙江卫视4K
-verified	深圳卫视	卫视频道	132	0.0		http://107.150.60.122/live/szwshd.m3u8
-verified	深圳卫视4K	卫视频道	3235	1153.5		http://101.35.240.114:88/live.php?id=深圳卫视4K
-verified	湖北卫视	卫视频道	131	0.0		http://107.150.60.122/live/hbwshd.m3u8
-verified	湖南卫视	卫视频道	140	0.0		http://107.150.60.122/live/hnwshd.m3u8
-verified	甘肃卫视	卫视频道	133	0.0		http://107.150.60.122/live/gswshd.m3u8
-verified	贵州卫视	卫视频道	128	0.0		http://107.150.60.122/live/gzwshd.m3u8
-verified	辽宁卫视	卫视频道	143	0.0		http://107.150.60.122/live/lnwshd.m3u8
-verified	重庆卫视	卫视频道	133	0.0		http://107.150.60.122/live/cqwshd.m3u8
-verified	陕西卫视	卫视频道	138	0.0		http://107.150.60.122/live/snwshd.m3u8
-verified	青海卫视	卫视频道	117	0.0		http://107.150.60.122/live/qhws.m3u8
-verified	云南娱乐	地方·云南	1423	0.0	低速复核通过	https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
-verified	云南都市	地方·云南	1343	0.0	低速复核通过	https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-verified	北京科教	地方·北京	1406	1207.3		http://120.76.248.139/live/bfgd/4200000113.m3u8
-verified	延边2	地方·吉林	3226	0.0		http://stream5.jlntv.cn/wq/playlist.m3u8
-verified	乐至综合	地方·四川	1490	1063.6		http://175.155.106.72:89/live1/live1.m3u8?zsicd
-verified	名山综合	地方·四川	7005	0.0	低速复核通过	https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-verified	四川科教	地方·四川	1822	880.3		http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
-verified	广安公共	地方·四川	1770	1027.5		http://live1.gatv.com.cn:85/live/GGPD.m3u8
-verified	松潘新闻综合	地方·四川	523	0.0	低速复核通过	http://live.spccmc.com:90/live/spxwzh.m3u8
-verified	汶川新闻综合	地方·四川	461	0.0	低速复核通过	http://live.iwcmt.cn:90/live/zhxw.m3u8
-verified	泸县新闻综合	地方·四川	1841	0.0	低速复核通过	https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
-verified	荥经综合	地方·四川	3486	2037.1		https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
-verified	金川乡村	地方·四川	1829	1012.6		http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-verified	金川新闻综合	地方·四川	1586	1012.8		http://139.203.180.9:90/live/zhxw.m3u8
-verified	雅安新闻综合	地方·四川	2711	1874.6		https://play.yunxya.com/channellive/xinwen.m3u8
-verified	青川综合	地方·四川	1611	1060.3		http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-verified	广德生活	地方·安徽	2832	1822.4		https://live.gdtv.ah.cn/live/newsTV.m3u8
-verified	太谷新闻综合	地方·山西	2455	0.0		https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
-verified	汾西综合	地方·山西	1326	0.0	低速复核通过	https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
-verified	东莞新闻综合	地方·广东	5699	2048.1		https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-verified	南国都市	地方·广东	884	0.0	低速复核通过	http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-verified	南国都市4K	地方·广东	687	0.0	低速复核通过	https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-verified	广东民生	地方·广东	183	0.0		http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
-verified	广东珠江	地方·广东	574	0.0		http://r.jdshipin.com/sE5vO
-verified	广州新闻	地方·广东	802	0.0	低速复核通过	http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-verified	广州综合	地方·广东	1063	0.0	低速复核通过	https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-verified	南宁影视娱乐	地方·广西	2312	0.0		http://hls.nntv.cn/nnlive/YSYL_244.m3u8
-verified	广西国际	地方·广西	242	0.0	低速复核通过	https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-verified	广西新闻	地方·广西	128	0.0		http://198.204.228.26/live/gxxw.m3u8
-verified	南京教科	地方·江苏	1210	0.0		http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-verified	南京新闻综合	地方·江苏	2134	0.0		http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-verified	南京眼	地方·江苏	922	0.0		https://nklive2.nbs.cn/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
-verified	苏州4K	地方·江苏	2648	1963.7		https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-verified	苏州文化生活	地方·江苏	1558	0.0		https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-verified	苏州新闻综合	地方·江苏	1025	0.0		https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-verified	苏州生活资讯	地方·江苏	1971	0.0		https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-verified	苏州社会经济	地方·江苏	1013	0.0		https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-verified	任丘综合	地方·河北	2007	1488.3		https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
-verified	兴隆综合	地方·河北	1983	1117.1		https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-verified	平泉综合	地方·河北	2000	1099.2		https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
-verified	昌黎综合	地方·河北	1829	1444.5		https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-verified	河北4K	地方·河北	1967	1809.9		https://event.pull.hebtv.com:443/live/live101.m3u8
-verified	清河经济综艺	地方·河北	2043	1175.9		https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-verified	邯郸公共频道	地方·河北	1979	1219.9		https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
-verified	邯郸新闻	地方·河北	1820	1732.8		https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-verified	邯郸科技教育	地方·河北	1840	1623.5		https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
-verified	云和新闻综合	地方·浙江	2047	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
-verified	浙江国际	地方·浙江	6241	576.3		https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
-verified	浙江教科	地方·浙江	4572	649.8		https://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
-verified	浙江新闻	地方·浙江	2172	650.2		https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
-verified	浙江民生	地方·浙江	3146	597.1		https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
-verified	浙江经济	地方·浙江	2956	651.6		https://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
-verified	浙江钱江	地方·浙江	2509	719.2		https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
-verified	海宁新闻综合	地方·浙江	1390	0.0	低速复核通过	https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
-verified	萧山生活	地方·浙江	1444	0.0	低速复核通过	https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-verified	萧山综合	地方·浙江	2814	1250.8		http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-verified	诸暨新闻综合	地方·浙江	7994	1156.1	TLS 握手失败	https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
-verified	象山新闻综合	地方·浙江	4973	1610.8		http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-verified	青田电视台	地方·浙江	4407	1808.2		http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
-verified	龙泉新闻综合	地方·浙江	1314	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
-verified	江夏新闻综合	地方·湖北	1715	1095.5		http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
-verified	云霄综合	地方·福建	1699	733.7		http://live.zzyxxw.com:85/live/xwzh.m3u8
-verified	福州少儿	地方·福建	1286	2088.7		http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-verified	福州生活	地方·福建	1281	2063.7		http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
-verified	朝阳新闻综合	地方·辽宁	1712	1109.9		http://120.76.248.139/live/bfgd/4200000282.m3u8
-verified	辽宁公共	地方·辽宁	2076	533.3		http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
-verified	辽宁北方	地方·辽宁	561	0.0	低速复核通过	http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
-verified	辽宁影视	地方·辽宁	1847	680.1		http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
-verified	辽宁影视剧	地方·辽宁	1612	1210.4		http://120.76.248.139/live/bfgd/4200000070.m3u8
-verified	辽宁教育青少	地方·辽宁	1635	1212.7		http://120.76.248.139/live/bfgd/4200000075.m3u8
-verified	辽宁生活	地方·辽宁	2586	348.8		http://dassby.qqff.top:99/live/辽宁生活/index.m3u8
-verified	辽宁经济	地方·辽宁	1808	1018.4		http://dassby.qqff.top:99/live/辽宁经济/index.m3u8
-verified	辽宁都市	地方·辽宁	1606	1223.6		http://120.76.248.139/live/bfgd/4200000068.m3u8
-verified	辽宁青少	地方·辽宁	1983	691.4		http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
-verified	七台河新闻综合	地方·黑龙江	4038	1026.2		http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
-verified	CCTV-1	央视频道	3959	880.0		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-verified	CCTV-10	央视频道	4866	1136.4		https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-verified	CCTV-11	央视频道	4061	869.8		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-verified	CCTV-12	央视频道	2474	354.1		http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-verified	CCTV-13	央视频道	2231	871.9		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-verified	CCTV-14	央视频道	2188	851.0		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
-verified	CCTV-15	央视频道	3292	295.6		http://gmxw.7766.org:808/hls/102/index.m3u8
-verified	CCTV-16	央视频道	3613	0.0		http://gmxw.7766.org:808/hls/169/index.m3u8
-verified	CCTV-17	央视频道	1952	915.9		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-verified	CCTV-2	央视频道	3990	876.2		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-verified	CCTV-3	央视频道	125	0.0		http://107.150.60.122/live/cctv3hd.m3u8
-verified	CCTV-4	央视频道	946	0.0		https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-verified	CCTV-5	央视频道	120	0.0		http://107.150.60.122/live/cctv5hd.m3u8
-verified	CCTV-5+	央视频道	192	0.0		http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
-verified	CCTV-6	央视频道	162	0.0		http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-verified	CCTV-7	央视频道	142	0.0		http://107.150.60.122/live/cctv7hd.m3u8
-verified	CCTV-8	央视频道	1700	719.5		http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-verified	CCTV-9	央视频道	2046	878.5		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-verified	CCTV4K真4K	央视频道	164	0.0		http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k
-verified	CEC国际健康	央视频道	1590	1748.4		http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
-verified	CEC国际教育	央视频道	2344	1910.1		http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
-verified	CEC国际旅游	央视频道	1639	1790.7		http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
-verified	CEC汉语文化	央视频道	1500	1849.6		http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
-verified	CGTN法语	央视频道	239	0.0		http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-verified	CGTN纪录	央视频道	893	0.0		https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-verified	CGTN英语	央视频道	1534	0.0		https://0472.org/hls/cgtn.m3u8
-verified	CGTN西语	央视频道	755	0.0		https://0472.org/hls/cgtnx.m3u8
-verified	CGTN阿语	央视频道	499	0.0		https://0472.org/hls/cgtna.m3u8
-verified	Arirang	海外频道	574	0.0	低速复核通过	https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-verified	CBC News	海外频道	299	0.0		https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
-verified	CGN中文台	海外频道	809	0.0		https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-verified	CNA	海外频道	252	0.0		https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-verified	Caillou	海外频道	566	0.0		https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
-verified	DLTV2	海外频道	2380	1002.6		https://cdn-live.dltv.ac.th/smil:origin01-dltv-02-adaptive.smil/chunklist_b3128000_slth.m3u8
-verified	DLTV9	海外频道	2378	1008.8		https://cdn-live.dltv.ac.th/smil:origin02-dltv-09-adaptive.smil/chunklist_b3128000_slth.m3u8
-verified	Desi Plus	海外频道	321	0.0		http://cdn2.live247stream.com/desiplus/tv/playlist.m3u8
-verified	Horse & Country	海外频道	154	0.0	低速复核通过	https://hncfree-samsungau.amagi.tv/playlist.m3u8
-verified	ISTV	海外频道	389	0.0		https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
-verified	Mr. Bean Anime Italy	海外频道	95	0.0	低速复核通过	https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-verified	Newsmax	海外频道	82	0.0	低速复核通过	http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-verified	Oh Muang Lao TV	海外频道	143	0.0		https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
-verified	PBS Kids Pacific	海外频道	213	0.0		https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
-verified	Pet Club TV	海外频道	615	0.0	低速复核通过	https://petclub-samsungaus.amagi.tv/playlist.m3u8
-verified	RT Arabic（阿语）	海外频道	1366	0.0	低速复核通过	https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
-verified	RT Balkan （塞尔维亚语）	海外频道	1263	0.0		https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
-verified	RT DE（德语）	海外频道	1556	0.0		https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
-verified	RT Doc-Русский（俄语纪录）	海外频道	1014	0.0	低速复核通过	https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
-verified	RT Documentary（英语纪录）	海外频道	1232	0.0		https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
-verified	RT Español（西语）	海外频道	582	0.0	低速复核通过	https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
-verified	RT Français（法语）	海外频道	1279	0.0		https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-verified	RT News（英语国际）	海外频道	603	0.0	低速复核通过	https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-verified	Stara TV Cianjur	海外频道	2407	1189.7		https://cianjur.staratv.id/hls/0/stream.m3u8
-verified	Stara TV Malang	海外频道	2186	1215.8		https://malang.staratv.id/hls/0/stream.m3u8
-verified	Stara TV Parahyangan	海外频道	2562	808.6		https://parahyangan.staratv.id/hls/0/stream.m3u8
-verified	Wild Earth	海外频道	239	0.0		https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-verified	WionNews	海外频道	592	0.0	低速复核通过	https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-verified	韩国EBS少儿	海外频道	2106	1587.5		http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-verified	Astro欢喜台	港澳台频道	151	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/hxt/
-verified	HOY TV	港澳台频道	235	0.0		https://fast.hidns.vip/163189/hoy
-verified	HOY资讯台	港澳台频道	269	0.0		https://fast.hidns.vip/163189/hoy78
-verified	RTHK31	港澳台频道	324	0.0		https://fast.hidns.vip/163189/rthk31
-verified	RTHK32	港澳台频道	316	0.0		https://fast.hidns.vip/163189/rthk32
-verified	TVB Plus	港澳台频道	177	0.0	低速复核通过	https://cdn3.indevs.in/stream/tvb/tvbp/
-verified	TVBS Asia	港澳台频道	430	0.0		http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-verified	TVB星河	港澳台频道	136	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/tvbxh/
-verified	人间卫视	港澳台频道	2830	1019.0		https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-verified	千禧经典台	港澳台频道	108	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/tvbc/
-verified	台视新闻	港澳台频道	300	0.0		http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-verified	唯心電視	港澳台频道	967	0.0	低速复核通过	https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-verified	大立电视台	港澳台频道	708	0.0	低速复核通过	http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-verified	明珠台	港澳台频道	167	0.0	低速复核通过	https://cdn3.indevs.in/stream/tvb/mzt/
-verified	澳门莲花	港澳台频道	745	0.0	低速复核通过	https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
-verified	翡翠台	港澳台频道	113	0.0	低速复核通过	https://cdn3.indevs.in/stream/tvb/fct/
-verified	香港卫视	港澳台频道	1910	1295.5		http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-verified	CCTV怀旧剧场	电影频道	208	0.0		http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-verified	CCTV第一剧场	电影频道	684	0.0		http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-verified	CCTV风云剧场	电影频道	186	0.0		http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
-verified	CHC动作电影	电影频道	141	0.0		http://198.204.228.26/live/chcdz.m3u8
-verified	CHC家庭影院	电影频道	124	0.0		http://107.150.60.122/live/chcjt.m3u8
-verified	CHC影迷电影	电影频道	196	0.0		http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
-verified	Cine Nanar	电影频道	408	0.0		https://zylo-cinenanar-rakuten.amagi.tv/playlist480p.m3u8
-verified	Cinemax Classics (1080p)	电影频道	458	0.0		http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-verified	Cinemax Hits (1080p)	电影频道	446	0.0		http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-verified	Cinemax West (720p)	电影频道	403	0.0		http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-verified	Paramount Network (1080p)	电影频道	399	0.0		http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-verified	Showtime Family Zone (720p)	电影频道	399	0.0		http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-verified	Universal Cinema (1080p)	电影频道	569	0.0		http://168.196.127.137:6001/play/a09b/index.m3u8
-verified	华数动作影院	电影频道	1606	1004.6		http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-verified	周星驰2专场	电影频道	3679	0.0		https://cfss.cc/Qs/hy.php
-verified	天映	电影频道	137	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/typd/
-verified	天映经典	电影频道	169	0.0	低速复核通过	https://cdn3.indevs.in/stream/live/ccm/
-verified	湖南电影	电影频道	1322	0.0		https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDYMPP360.m3u8
-verified	美亚C+	电影频道	1411	1436.7		http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
-verified	重温经典	电影频道	2714	1745.0	连接超时	http://8.138.7.223/tv/cwjd.php
-verified	长影频道	电影频道	5127	0.0		http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
-verified	韩国电影1	电影频道	1216	0.0		https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
-verified	韩国电影2	电影频道	479	0.0		https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
+unverified	FILMBOX+ Emotion (720p)	电影频道	6006	0.0	连接超时	http://92.114.85.87:8008/play/a008/index.m3u8
+unverified	NewTV古装剧场	电影频道	875	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_947_1080P_t10/c58_fast_947_1080P_t10.m3u8?d
+unverified	NewTV大家剧场	电影频道	935	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_975_1080P_t10/c58_fast_975_1080P_t10.m3u8?d
+unverified	NewTV家庭剧场	电影频道	721	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_999_1080P_t10/c59_fast_999_1080P_t10.m3u8?d
+unverified	NewTV泰语剧场	电影频道	726	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_949_1080P_t10/c58_fast_949_1080P_t10.m3u8?d
+unverified	NewTV爱情剧场	电影频道	688	0.0	复核仍失败（HTTP 403（限流/地区限制））	http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c59_fast_967_1080P_t10/c59_fast_967_1080P_t10.m3u8?d
+unverified	天映新加坡	电影频道	291	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/typd/
+unverified	天映经典台	电影频道	214	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/ccm/
+unverified	天映经典台2	电影频道	287	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/ccm/
+unverified	天映频道	电影频道	182	0.0	域名解析失败	http://cdn3.123.rr.kg/stream/live/typd/
+unverified	黄金华剧台(WebVTT字幕)	电影频道	211	0.0	域名解析失败	http://cdn10.123.rr.kg/163189/hjhjt/
+verified	ACI Sport TV	体育·赛事台	1961	0.0		https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+verified	Africa 24 Sport	体育·赛事台	2931	0.0		https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+verified	Bahrain Sports 1	体育·赛事台	1444	0.0		https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+verified	Bein Sports Extra 2	体育·赛事台	71	0.0		https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+verified	Cricket Gold (1080p)	体育·赛事台	358	0.0		https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+verified	Fox Sports News (1080p)	体育·赛事台	498	0.0		https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+verified	NBC Sports	体育·赛事台	77	0.0		https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+verified	NBC Sports NOW (1080p)	体育·赛事台	668	0.0		https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+verified	NHL FAST	体育·赛事台	185	0.0		https://nhl-firetv.amagi.tv/playlist1080p.m3u8
+verified	NHL Network (1080p)	体育·赛事台	297	0.0		https://nhl-firetv.amagi.tv/playlist.m3u8
+verified	Oman Sports TV	体育·赛事台	199	0.0	低速复核通过	https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+verified	Sports Fishing TV	体育·赛事台	225	0.0		https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
+verified	Trace Sports	体育·赛事台	168	0.0		https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+verified	Willow Sports (1080p)	体育·赛事台	291	0.0		https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+verified	beIN SPORTS XTRA (1080p)	体育·赛事台	126	0.0		https://bein-xtra-bein.amagi.tv/playlist.m3u8
+verified	辽宁体育	体育·赛事台	1871	661.8		http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
+verified	Goal TV	其他频道	1212	0.0		https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+verified	JC乡村频道	其他频道	2007	963.0		http://live.jinchuanrmt.com:90/live/jcxc.m3u8
+verified	MTRSPT	其他频道	538	0.0		https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+verified	WOF 1	其他频道	854	0.0		https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
+verified	iQIYI	其他频道	311	0.0		https://cdn3.indevs.in/stream/live/iqiyi/
+verified	中华特产	其他频道	1682	1163.1		http://120.76.248.139/live/bfgd/4200000158.m3u8
+verified	四海钓鱼	其他频道	1751	778.3		http://120.76.248.139/live/bfgd/4200000229.m3u8
+verified	新视觉HD	其他频道	1730	1167.0		http://120.76.248.139/live/bfgd/4200000249.m3u8
+verified	梨园频道	其他频道	2585	1037.4		https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=ebea42451370372b34e6343654e5d4d6&wsTime=1791193106
+verified	环球旅游	其他频道	1412	1163.6		http://120.76.248.139/live/bfgd/4200000147.m3u8
+verified	环球电视	其他频道	2119	737.1		http://utv1.hqtvzb.com:9999/hls/world.m3u8
+verified	长江大桥	其他频道	1690	0.0		https://nklive2.nbs.cn/hls/292e69b9-9ca1-4908-bba0-32438dd7c464/index.m3u8
+verified	凤凰香港	凤凰卫视	1549	0.0		http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
+verified	三沙卫视	卫视频道	300	0.0		http://107.150.60.122/live/ssws.m3u8
+verified	东南卫视	卫视频道	325	0.0		http://198.204.228.26/live/dnwshd.m3u8
+verified	东方卫视	卫视频道	307	0.0		http://107.150.60.122/live/dfwshd.m3u8
+verified	云南卫视	卫视频道	248	0.0		http://107.150.60.122/live/ynwshd.m3u8
+verified	农林卫视	卫视频道	1732	1168.0		http://120.76.248.139/live/bfgd/4200000122.m3u8
+verified	北京卫视	卫视频道	254	0.0		http://107.150.60.122/live/bjwshd.m3u8
+verified	吉林卫视	卫视频道	253	0.0		http://107.150.60.122/live/jlwshd.m3u8
+verified	四川卫视	卫视频道	307	0.0		http://107.150.60.122/live/scwshd.m3u8
+verified	天津卫视	卫视频道	305	0.0		http://107.150.60.122/live/tjwshd.m3u8
+verified	宁夏卫视	卫视频道	1488	1157.0		http://120.76.248.139/live/bfgd/4200000118.m3u8
+verified	安徽卫视	卫视频道	311	0.0		http://107.150.60.122/live/ahwshd.m3u8
+verified	山东卫视	卫视频道	311	0.0		http://107.150.60.122/live/sdwshd.m3u8
+verified	山西卫视	卫视频道	348	0.0		http://107.150.60.122/live/sxwshd.m3u8
+verified	广东卫视	卫视频道	320	0.0		http://107.150.60.122/live/gdwshd.m3u8
+verified	广西卫视	卫视频道	248	0.0		http://107.150.60.122/live/gxwshd.m3u8
+verified	延边卫视	卫视频道	561	0.0	低速复核通过	https://srs.iyb983.cn/video/CYS/index.m3u8
+verified	江苏卫视	卫视频道	302	0.0		http://198.204.228.26/live/jswshd.m3u8
+verified	江苏卫视4K	卫视频道	3366	1026.2		http://8.138.7.223/tv/jsws4k.php
+verified	江西卫视	卫视频道	299	0.0		http://107.150.60.122/live/jxwshd.m3u8
+verified	河北卫视	卫视频道	1868	2051.1		https://event.pull.hebtv.com/live/live101.m3u8
+verified	河南卫视	卫视频道	247	0.0		http://107.150.60.122/live/hawshd.m3u8
+verified	浙江卫视	卫视频道	1012	0.0		https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+verified	浙江卫视4K	卫视频道	2871	704.5		http://101.35.240.114:88/live.php?id=浙江卫视4K
+verified	深圳卫视	卫视频道	301	0.0		http://107.150.60.122/live/szwshd.m3u8
+verified	深圳卫视4K	卫视频道	3058	0.0		http://101.35.240.114:88/live.php?id=深圳卫视4K
+verified	湖北卫视	卫视频道	303	0.0		http://107.150.60.122/live/hbwshd.m3u8
+verified	湖南卫视	卫视频道	301	0.0		http://107.150.60.122/live/hnwshd.m3u8
+verified	甘肃卫视	卫视频道	303	0.0		http://107.150.60.122/live/gswshd.m3u8
+verified	贵州卫视	卫视频道	253	0.0		http://107.150.60.122/live/gzwshd.m3u8
+verified	辽宁卫视	卫视频道	302	0.0		http://107.150.60.122/live/lnwshd.m3u8
+verified	重庆卫视	卫视频道	261	0.0		http://107.150.60.122/live/cqwshd.m3u8
+verified	陕西卫视	卫视频道	301	0.0		http://107.150.60.122/live/snwshd.m3u8
+verified	青海卫视	卫视频道	300	0.0		http://107.150.60.122/live/qhws.m3u8
+verified	云南娱乐	地方·云南	2362	0.0		https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
+verified	云南都市	地方·云南	2343	0.0		https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
+verified	北京科教	地方·北京	1693	1168.7		http://120.76.248.139/live/bfgd/4200000113.m3u8
+verified	延边2	地方·吉林	5151	858.2		http://stream5.jlntv.cn/wq/playlist.m3u8
+verified	乐至综合	地方·四川	1561	1005.2		http://175.155.106.72:89/live1/live1.m3u8?zsicd
+verified	名山综合	地方·四川	2246	0.0		https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+verified	四川科教	地方·四川	2543	444.6		http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
+verified	广安公共	地方·四川	558	0.0	低速复核通过	http://live1.gatv.com.cn:85/live/GGPD.m3u8
+verified	松潘新闻综合	地方·四川	1639	983.0		http://live.spccmc.com:90/live/spxwzh.m3u8
+verified	汶川新闻综合	地方·四川	502	0.0	低速复核通过	http://live.iwcmt.cn:90/live/zhxw.m3u8
+verified	泸县新闻综合	地方·四川	1671	0.0	低速复核通过	https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
+verified	荥经综合	地方·四川	2368	0.0		https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+verified	金川乡村	地方·四川	1738	1004.4		http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
+verified	金川新闻综合	地方·四川	1643	986.1		http://139.203.180.9:90/live/zhxw.m3u8
+verified	雅安新闻综合	地方·四川	3174	0.0		https://play.yunxya.com/channellive/xinwen.m3u8
+verified	青川综合	地方·四川	1711	992.0		http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+verified	广德生活	地方·安徽	2944	0.0		https://live.gdtv.ah.cn/live/newsTV.m3u8
+verified	太谷新闻综合	地方·山西	2237	0.0		https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
+verified	汾西综合	地方·山西	5051	0.0		https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
+verified	东莞新闻综合	地方·广东	1128	0.0	低速复核通过	https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+verified	南国都市	地方·广东	2267	1073.1		http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+verified	南国都市4K	地方·广东	2167	1268.8		https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+verified	广东民生	地方·广东	1019	0.0		http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
+verified	广东珠江	地方·广东	518	0.0		http://r.jdshipin.com/sE5vO
+verified	广州新闻	地方·广东	1939	1074.2		http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
+verified	广州综合	地方·广东	2391	1279.9		https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+verified	南宁影视娱乐	地方·广西	2422	0.0		http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+verified	广西国际	地方·广西	1190	0.0		https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
+verified	广西新闻	地方·广西	308	0.0		http://198.204.228.26/live/gxxw.m3u8
+verified	南京教科	地方·江苏	1266	0.0		http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+verified	南京新闻综合	地方·江苏	873	0.0		http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+verified	南京眼	地方·江苏	1266	0.0		https://nklive2.nbs.cn/hls/2496cb32-fa2a-469b-bfd7-2d1991d671d5/index.m3u8
+verified	苏州4K	地方·江苏	2171	0.0		https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+verified	苏州文化生活	地方·江苏	1246	0.0		https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+verified	苏州新闻综合	地方·江苏	2017	0.0		https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+verified	苏州生活资讯	地方·江苏	1762	0.0		https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+verified	苏州社会经济	地方·江苏	1897	0.0		https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+verified	任丘综合	地方·河北	2065	1678.0		https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
+verified	兴隆综合	地方·河北	2080	1079.9		https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+verified	平泉综合	地方·河北	1763	2079.5		https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+verified	昌黎综合	地方·河北	2030	1798.8		https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+verified	河北4K	地方·河北	1934	2025.9		https://event.pull.hebtv.com:443/live/live101.m3u8
+verified	清河经济综艺	地方·河北	2062	1086.9		https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
+verified	邯郸公共频道	地方·河北	1954	1773.2		https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+verified	邯郸新闻	地方·河北	2098	1114.2		https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+verified	邯郸科技教育	地方·河北	2037	1056.6		https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+verified	云和新闻综合	地方·浙江	1455	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+verified	浙江国际	地方·浙江	3735	677.3		https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+verified	浙江教科	地方·浙江	3118	622.6		https://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+verified	浙江新闻	地方·浙江	5553	667.8		https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
+verified	浙江民生	地方·浙江	2350	600.9		https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+verified	浙江经济	地方·浙江	2381	689.8		https://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
+verified	浙江钱江	地方·浙江	2821	655.4		https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
+verified	海宁新闻综合	地方·浙江	2645	0.0		https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+verified	萧山生活	地方·浙江	3488	0.0	低速复核通过	https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+verified	萧山综合	地方·浙江	485	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+verified	诸暨新闻综合	地方·浙江	3319	0.0	低速复核通过	https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+verified	象山新闻综合	地方·浙江	1466	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+verified	青田电视台	地方·浙江	1204	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+verified	龙泉新闻综合	地方·浙江	1492	0.0	低速复核通过	http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+verified	江夏新闻综合	地方·湖北	1804	1030.1		http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+verified	云霄综合	地方·福建	3165	403.7		http://live.zzyxxw.com:85/live/xwzh.m3u8
+verified	福州少儿	地方·福建	1380	1969.3		http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+verified	福州生活	地方·福建	1329	1972.7		http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+verified	朝阳新闻综合	地方·辽宁	1725	774.5		http://120.76.248.139/live/bfgd/4200000282.m3u8
+verified	辽宁公共	地方·辽宁	3286	0.0		http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
+verified	辽宁北方	地方·辽宁	3107	0.0		http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
+verified	辽宁影视	地方·辽宁	2434	395.6		http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
+verified	辽宁影视剧	地方·辽宁	1513	1167.5		http://120.76.248.139/live/bfgd/4200000070.m3u8
+verified	辽宁教育青少	地方·辽宁	1682	1149.3		http://120.76.248.139/live/bfgd/4200000075.m3u8
+verified	辽宁生活	地方·辽宁	1887	673.8		http://dassby.qqff.top:99/live/辽宁生活/index.m3u8
+verified	辽宁经济	地方·辽宁	560	0.0	低速复核通过	http://dassby.qqff.top:99/live/辽宁经济/index.m3u8
+verified	辽宁都市	地方·辽宁	1406	1175.0		http://120.76.248.139/live/bfgd/4200000068.m3u8
+verified	辽宁青少	地方·辽宁	2202	483.5		http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
+verified	七台河新闻综合	地方·黑龙江	2102	0.0	低速复核通过	http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+verified	CCTV-1	央视频道	2832	822.4		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+verified	CCTV-10	央视频道	1054	0.0	低速复核通过	https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+verified	CCTV-11	央视频道	3522	831.2		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+verified	CCTV-12	央视频道	4009	268.8		http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+verified	CCTV-13	央视频道	2431	781.4		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+verified	CCTV-14	央视频道	2376	834.9		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+verified	CCTV-15	央视频道	1326	0.0	低速复核通过	http://gmxw.7766.org:808/hls/102/index.m3u8
+verified	CCTV-16	央视频道	4523	281.0		http://gmxw.7766.org:808/hls/169/index.m3u8
+verified	CCTV-17	央视频道	2266	852.8		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+verified	CCTV-2	央视频道	2807	853.8		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+verified	CCTV-3	央视频道	302	0.0		http://107.150.60.122/live/cctv3hd.m3u8
+verified	CCTV-4	央视频道	835	0.0		https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+verified	CCTV-5	央视频道	303	0.0		http://107.150.60.122/live/cctv5hd.m3u8
+verified	CCTV-5+	央视频道	885	0.0		http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+verified	CCTV-6	央视频道	328	0.0		http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+verified	CCTV-7	央视频道	299	0.0		http://107.150.60.122/live/cctv7hd.m3u8
+verified	CCTV-8	央视频道	1528	1023.9		http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+verified	CCTV-9	央视频道	2282	858.6		http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+verified	CCTV4K真4K	央视频道	379	0.0		http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k
+verified	CEC国际健康	央视频道	1602	1837.1		http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+verified	CEC国际旅游	央视频道	1669	1810.3		http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+verified	CEC汉语文化	央视频道	1484	1762.2		http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+verified	CGTN法语	央视频道	250	0.0		http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+verified	CGTN纪录	央视频道	366	0.0		https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+verified	CGTN英语	央视频道	1967	0.0		https://0472.org/hls/cgtn.m3u8
+verified	CGTN西语	央视频道	361	0.0		https://0472.org/hls/cgtnx.m3u8
+verified	CGTN阿语	央视频道	480	0.0		https://0472.org/hls/cgtna.m3u8
+verified	Arirang	海外频道	262	0.0	低速复核通过	https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+verified	CBC News	海外频道	367	0.0		https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
+verified	CGN中文台	海外频道	591	0.0	低速复核通过	https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+verified	CNA	海外频道	58	0.0		https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+verified	Caillou	海外频道	382	0.0	低速复核通过	https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+verified	DLTV2	海外频道	2376	1024.3		https://cdn-live.dltv.ac.th/smil:origin01-dltv-02-adaptive.smil/chunklist_b3128000_slth.m3u8
+verified	DLTV9	海外频道	2290	1023.4		https://cdn-live.dltv.ac.th/smil:origin02-dltv-09-adaptive.smil/chunklist_b3128000_slth.m3u8
+verified	Desi Plus	海外频道	128	0.0	低速复核通过	http://cdn2.live247stream.com/desiplus/tv/playlist.m3u8
+verified	Horse & Country	海外频道	260	0.0		https://hncfree-samsungau.amagi.tv/playlist.m3u8
+verified	ISTV	海外频道	518	0.0		https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
+verified	Mr. Bean Anime Italy	海外频道	368	0.0		https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+verified	Newsmax	海外频道	145	0.0		http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+verified	Oh Muang Lao TV	海外频道	254	0.0		https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+verified	PBS Kids Pacific	海外频道	84	0.0		https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+verified	Pet Club TV	海外频道	1951	0.0		https://petclub-samsungaus.amagi.tv/playlist.m3u8
+verified	RT Arabic（阿语）	海外频道	990	0.0		https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+verified	RT Balkan （塞尔维亚语）	海外频道	992	0.0		https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
+verified	RT DE（德语）	海外频道	1197	0.0	低速复核通过	https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
+verified	RT Doc-Русский（俄语纪录）	海外频道	1337	0.0		https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+verified	RT Documentary（英语纪录）	海外频道	508	0.0	低速复核通过	https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+verified	RT Español（西语）	海外频道	1684	0.0	低速复核通过	https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
+verified	RT Français（法语）	海外频道	987	0.0		https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
+verified	RT News（英语国际）	海外频道	986	0.0		https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+verified	Stara TV Cianjur	海外频道	2476	1121.0		https://cianjur.staratv.id/hls/0/stream.m3u8
+verified	Stara TV Malang	海外频道	2426	754.7		https://malang.staratv.id/hls/0/stream.m3u8
+verified	Stara TV Parahyangan	海外频道	2525	1110.3		https://parahyangan.staratv.id/hls/0/stream.m3u8
+verified	Wild Earth	海外频道	230	0.0		https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+verified	WionNews	海外频道	64	0.0		https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+verified	韩国EBS少儿	海外频道	1713	1437.9		http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+verified	Astro欢喜台	港澳台频道	347	0.0		https://cdn3.indevs.in/stream/live/hxt/
+verified	HOY TV	港澳台频道	168	0.0		https://fast.hidns.vip/163189/hoy
+verified	HOY资讯台	港澳台频道	231	0.0		https://fast.hidns.vip/163189/hoy78
+verified	RTHK31	港澳台频道	163	0.0		https://fast.hidns.vip/163189/rthk31
+verified	RTHK32	港澳台频道	314	0.0		https://fast.hidns.vip/163189/rthk32
+verified	TVB Plus	港澳台频道	296	0.0		https://cdn3.indevs.in/stream/tvb/tvbp/
+verified	TVBS Asia	港澳台频道	549	0.0		http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+verified	TVB星河	港澳台频道	319	0.0		https://cdn3.indevs.in/stream/live/tvbxh/
+verified	人间卫视	港澳台频道	2958	959.0		https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+verified	千禧经典台	港澳台频道	313	0.0		https://cdn3.indevs.in/stream/live/tvbc/
+verified	台视新闻	港澳台频道	364	0.0		http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+verified	唯心電視	港澳台频道	2386	1440.5		https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+verified	大立电视台	港澳台频道	597	0.0	低速复核通过	http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+verified	明珠台	港澳台频道	272	0.0		https://cdn3.indevs.in/stream/tvb/mzt/
+verified	澳门莲花	港澳台频道	1604	0.0	低速复核通过	https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
+verified	翡翠台	港澳台频道	210	0.0		https://cdn3.indevs.in/stream/tvb/fct/
+verified	香港卫视	港澳台频道	2334	515.2		http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+verified	CCTV怀旧剧场	电影频道	366	0.0		http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+verified	CCTV第一剧场	电影频道	355	0.0		http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+verified	CCTV风云剧场	电影频道	354	0.0		http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+verified	CHC动作电影	电影频道	297	0.0		http://198.204.228.26/live/chcdz.m3u8
+verified	CHC家庭影院	电影频道	313	0.0		http://107.150.60.122/live/chcjt.m3u8
+verified	CHC影迷电影	电影频道	344	0.0		http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
+verified	Cine Nanar	电影频道	251	0.0		https://zylo-cinenanar-rakuten.amagi.tv/playlist480p.m3u8
+verified	Cinemax Classics (1080p)	电影频道	352	0.0		http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+verified	Cinemax Hits (1080p)	电影频道	343	0.0		http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+verified	Cinemax West (720p)	电影频道	375	0.0		http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+verified	Paramount Network (1080p)	电影频道	382	0.0		http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+verified	Showtime Family Zone (720p)	电影频道	365	0.0		http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+verified	Universal Cinema (1080p)	电影频道	541	0.0		http://168.196.127.137:6001/play/a09b/index.m3u8
+verified	华数动作影院	电影频道	1704	888.0		http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+verified	周星驰2专场	电影频道	4206	2081.1	连接超时	https://cfss.cc/Qs/hy.php
+verified	天映	电影频道	288	0.0		https://cdn3.indevs.in/stream/live/typd/
+verified	天映经典	电影频道	285	0.0		https://cdn3.indevs.in/stream/live/ccm/
+verified	湖南电影	电影频道	1007	0.0		https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDYMPP360.m3u8
+verified	美亚C+	电影频道	1464	1281.4		http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+verified	重温经典	电影频道	4289	1629.4		http://8.138.7.223/tv/cwjd.php
+verified	长影频道	电影频道	1119	0.0	低速复核通过	http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
+verified	韩国电影1	电影频道	994	0.0		https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+verified	韩国电影2	电影频道	289	0.0		https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
