@@ -1,22 +1,21 @@
 # 直播源清洗报告
 
-生成时间：2026-12-31 08:27 (UTC+8)
+生成时间：2027-01-01 08:11 (UTC+8)
 
 | 指标 | 数值 |
 | --- | --- |
 | 原始条目 | 308 |
-| 实测通过 | 233 |
-| 未通过校验（保留待核） | 61 |
+| 实测通过 | 234 |
+| 未通过校验（保留待核） | 60 |
 | 本机判定不可达 | 14 |
 | 写入订阅 | 294 |
 | 有效频道数 | 294 |
-| 平均响应 | 1341 ms |
+| 平均响应 | 1295 ms |
 
 ## 保留但未校验
 
 | 频道 | 原因 |
 | --- | --- |
-| 东方卫视4K | 连接超时 |
 | 安多卫视 | 域名解析失败 |
 | 湖南卫视4K | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 黑龙江卫视 | URLError |
@@ -26,6 +25,7 @@
 | 河北影视 | HTTP 302 |
 | 河北经济 | HTTP 302 |
 | 河北都市 | HTTP 302 |
+| 汾西综合 | 连接超时 |
 | 哈尔滨娱乐 | URLError |
 | 哈尔滨影视 | URLError |
 | 哈尔滨新闻综合 | URLError |
@@ -36,6 +36,8 @@
 | 黑龙江文体 | URLError |
 | 黑龙江都市 | URLError |
 | 绍兴电视台公共 | 连接超时 |
+| 萧山生活 | TLS 握手失败 |
+| 诸暨新闻综合 | TLS 握手失败 |
 | 新野综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 永城综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
 | 荥阳综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
@@ -44,14 +46,11 @@
 | 广元综合 | 连接超时 |
 | 旺苍新闻综合 | URLError |
 | 朝天综合 | 连接超时 |
-| 易门综合 | 复核仍失败（HTTP 403（限流/地区限制）） |
-| 通海电视台 | 复核仍失败（HTTP 403（限流/地区限制）） |
 
 ## 本机判定不可达（节选）
 
 | 频道 | 状态 | 地址 |
 | --- | --- | --- |
-| CEC国际教育 | HTTP 404 | `http://play.cec-tv.com.cn/channel/cec-tv3.m3u8` |
 | 海南卫视 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=hnws` |
 | 重庆新闻 | 返回非流内容 | `http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub` |
 | 山东教育 | HTTP 404 | `https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8` |
@@ -60,18 +59,20 @@
 | 海南文旅 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd` |
 | 海南新闻 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd` |
 | 海南自贸 | HTTP 404 | `http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd` |
+| Bahrain Sports 1 | HTTP 404 | `https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.` |
 | Fox Sports (1080p) | HTTP 404 | `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8` |
 | Golf Channel (United States) (576p) | HTTP 404 | `https://tvsen6.aynaott.com/golfchannel/index.m3u8` |
 | 美亚电影 | 返回非流内容 | `http://iptv.4666888.xyz/iptv2A.php?id=30` |
+| 黄金华剧台(WebVTT字幕) | 播放列表停滞（循环回放） | `http://cdn10.123.rr.kg/163189/hjhjt/` |
 | Red Bull TV | HTTP 404 | `https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3` |
-| RMTV | HTTP 404 | `https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8` |
 
 ## 移出订阅的原因
 
 | 原因 | 条数 |
 | --- | --- |
-| HTTP 404 | 12 |
+| HTTP 404 | 11 |
 | 返回非流内容 | 2 |
+| 播放列表停滞（循环回放） | 1 |
 
 完整逐条清单见 `removed.tsv`（14 条）。
 未通过校验但未判死的源另存于 `pending.m3u`，需要时可自行加回。

@@ -1,15 +1,15 @@
 状态	频道	分组	响应ms	速度kbps	备注	地址
-dead	Fox Sports (1080p)	体育·赛事台	275	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-dead	Golf Channel (United States) (576p)	体育·赛事台	861	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
-dead	RMTV	其他频道	505	0.0	HTTP 404	https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-dead	海南卫视	卫视频道	1004	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-dead	山东教育	地方·山东	2020	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
-dead	海南公共	地方·海南	1066	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
-dead	海南少儿	地方·海南	559	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
-dead	海南文旅	地方·海南	1287	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
-dead	海南新闻	地方·海南	554	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
-dead	海南自贸	地方·海南	814	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
-dead	重庆新闻	地方·重庆	120	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
-dead	CEC国际教育	央视频道	1389	0.0	HTTP 404	http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
-dead	Red Bull TV	海外频道	156	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-dead	美亚电影	电影频道	113	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+dead	Bahrain Sports 1	体育·赛事台	561	0.0	HTTP 404	https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+dead	Fox Sports (1080p)	体育·赛事台	375	0.0	HTTP 404	http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+dead	Golf Channel (United States) (576p)	体育·赛事台	692	0.0	HTTP 404	https://tvsen6.aynaott.com/golfchannel/index.m3u8
+dead	海南卫视	卫视频道	690	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+dead	山东教育	地方·山东	2471	0.0	HTTP 404	https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+dead	海南公共	地方·海南	840	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=ggpd
+dead	海南少儿	地方·海南	567	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=sepd
+dead	海南文旅	地方·海南	456	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=wlpd
+dead	海南新闻	地方·海南	456	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=xwpd
+dead	海南自贸	地方·海南	924	0.0	HTTP 404	http://nn.7x9d.cn/地方台8563/海南.php?id=jjpd
+dead	重庆新闻	地方·重庆	19	0.0	返回非流内容	http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
+dead	Red Bull TV	海外频道	169	0.0	HTTP 404	https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+dead	美亚电影	电影频道	28	0.0	返回非流内容	http://iptv.4666888.xyz/iptv2A.php?id=30
+dead	黄金华剧台(WebVTT字幕)	电影频道	748	0.0	播放列表停滞（循环回放）	http://cdn10.123.rr.kg/163189/hjhjt/
